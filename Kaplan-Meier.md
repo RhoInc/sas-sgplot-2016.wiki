@@ -1,10 +1,10 @@
-The Kaplan Meier plot will be developed in several steps. A succinct version of the code is available [here](https://github.com/srosanba/sas-sgplot/blob/master/src/kaplan_meier.sas). 
+The Kaplan Meier plot will be developed in several steps. A succinct version of the code is available [here](https://github.com/RhoInc/sas-sgplot/blob/master/src/kaplan_meier.sas). 
 
 ## The Goal
 
 On this page we walk through the process of creating a Kaplan Meier graph, complete with censoring symbols and the number of subjects at risk at each time point. The end goal looks like this:
 
-![kaplan meier the goal](https://github.com/srosanba/sas-sgplot/blob/master/img/kaplan_meier/the_goal.png)
+![kaplan meier the goal](https://github.com/RhoInc/sas-sgplot/blob/master/img/kaplan_meier/the_goal.png)
 
 ## Dummy Data
 
@@ -26,13 +26,13 @@ data derive.adtte;
 run;
 ```
 
-![kaplan meier dummy data](https://github.com/srosanba/sas-sgplot/blob/master/img/kaplan_meier/dummy_data.png)
+![kaplan meier dummy data](https://github.com/RhoInc/sas-sgplot/blob/master/img/kaplan_meier/dummy_data.png)
 
 ## Curve Only
 
 In this step we learn how to produce a "curve only" plot.
 
-![kaplan meier curve only](https://github.com/srosanba/sas-sgplot/blob/master/img/kaplan_meier/curve_only.png)
+![kaplan meier curve only](https://github.com/RhoInc/sas-sgplot/blob/master/img/kaplan_meier/curve_only.png)
 
 In order to plot Kaplan Meier we must first calculate Kaplan Meier statistics. Fortunately, there's a PROC for that. 
 
@@ -86,13 +86,13 @@ proc sgplot data=km10;
 run;
 ```
 
-![kaplan meier curve only](https://github.com/srosanba/sas-sgplot/blob/master/img/kaplan_meier/curve_only.png)
+![kaplan meier curve only](https://github.com/RhoInc/sas-sgplot/blob/master/img/kaplan_meier/curve_only.png)
 
 ## Make Nice Axes
 
 In this step we make the axes look nice.
 
-![kaplan meier make nice axes](https://github.com/srosanba/sas-sgplot/blob/master/img/kaplan_meier/make_nice_axes.png)
+![kaplan meier make nice axes](https://github.com/RhoInc/sas-sgplot/blob/master/img/kaplan_meier/make_nice_axes.png)
 
 First we create a label for the y-axis based on the variable `param`.
 
@@ -159,13 +159,13 @@ proc sgplot data=km10;
 run;
 ```
 
-![kaplan meier make nice axes](https://github.com/srosanba/sas-sgplot/blob/master/img/kaplan_meier/make_nice_axes.png)
+![kaplan meier make nice axes](https://github.com/RhoInc/sas-sgplot/blob/master/img/kaplan_meier/make_nice_axes.png)
 
 ## Add Censor Symbols
 
 Next we add censor symbols to our plot.
 
-![kaplan meier add censor symbols](https://github.com/srosanba/sas-sgplot/blob/master/img/kaplan_meier/add_censor_symbols.png)
+![kaplan meier add censor symbols](https://github.com/RhoInc/sas-sgplot/blob/master/img/kaplan_meier/add_censor_symbols.png)
 
 This is accomplished through the addition of a `scatter` statement. 
 
@@ -186,13 +186,13 @@ proc sgplot data=km10;
 run;
 ```
 
-![kaplan meier add censor symbols](https://github.com/srosanba/sas-sgplot/blob/master/img/kaplan_meier/add_censor_symbols.png)
+![kaplan meier add censor symbols](https://github.com/RhoInc/sas-sgplot/blob/master/img/kaplan_meier/add_censor_symbols.png)
 
 ## Make Nice Legend
 
 Next we clean up the legend.
 
-![kaplan meier make nice legend](https://github.com/srosanba/sas-sgplot/blob/master/img/kaplan_meier/make_nice_legend.png)
+![kaplan meier make nice legend](https://github.com/RhoInc/sas-sgplot/blob/master/img/kaplan_meier/make_nice_legend.png)
 
 First we identify all `trtpn` and `trtp` combinations, applying the resulting format to the `stratumnum` variable.
 
@@ -237,13 +237,13 @@ proc sgplot data=km10;
 run;
 ```
 
-![kaplan meier make nice legend](https://github.com/srosanba/sas-sgplot/blob/master/img/kaplan_meier/make_nice_legend.png)
+![kaplan meier make nice legend](https://github.com/RhoInc/sas-sgplot/blob/master/img/kaplan_meier/make_nice_legend.png)
 
 ## Add Censor Legend
 
 Next we add a secondary legend for the censor symbols.
 
-![kaplan meier add censor legend](https://github.com/srosanba/sas-sgplot/blob/master/img/kaplan_meier/add_censor_legend.png)
+![kaplan meier add censor legend](https://github.com/RhoInc/sas-sgplot/blob/master/img/kaplan_meier/add_censor_legend.png)
 
 This is accomplished by adding a second `scatter` statement (prior to the first) as well as a second `keylegend` statement. 
 
@@ -273,7 +273,7 @@ run;
 
 The next-to-last step is to add the number at risk at each time point.
 
-![kaplan meier add at risk](https://github.com/srosanba/sas-sgplot/blob/master/img/kaplan_meier/add_at_risk.png)
+![kaplan meier add at risk](https://github.com/RhoInc/sas-sgplot/blob/master/img/kaplan_meier/add_at_risk.png)
 
 We begin by modifying our original `proc lifetest` code. Adding the `atrisk=` option has the effect of adding the number at risk results to the `survivalplot` data object. That's pretty convenient if you ask me.
 
@@ -288,7 +288,7 @@ proc lifetest data=km00 plots=(survival(atrisk=&values));
 run;
 ```
 
-![kaplan meier at risk data](https://github.com/srosanba/sas-sgplot/blob/master/img/kaplan_meier/at_risk_data.png)
+![kaplan meier at risk data](https://github.com/RhoInc/sas-sgplot/blob/master/img/kaplan_meier/at_risk_data.png)
 
 We use the variable `atrisk` to create a new variable `xatn`, complete with a format to prevent missing values to from showing up as a dot.
 
@@ -331,13 +331,13 @@ proc sgplot data=km20;
 run;
 ```
 
-![kaplan meier add at risk](https://github.com/srosanba/sas-sgplot/blob/master/img/kaplan_meier/add_at_risk.png)
+![kaplan meier add at risk](https://github.com/RhoInc/sas-sgplot/blob/master/img/kaplan_meier/add_at_risk.png)
 
 ## Style Modifications
 
 As a final step, we perform some style modifications to change colors and fonts.
 
-![kaplan meier style modifications](https://github.com/srosanba/sas-sgplot/blob/master/img/kaplan_meier/style_modifications.png)
+![kaplan meier style modifications](https://github.com/RhoInc/sas-sgplot/blob/master/img/kaplan_meier/style_modifications.png)
 
 The simplest way to change colors for grouped data is with the `%modstyle` macro. Here we use the style `rtf` to create a new style named `kmstyle0`.
 
@@ -385,8 +385,8 @@ run;
 ods rtf close;
 ```
 
-![kaplan meier style modifications](https://github.com/srosanba/sas-sgplot/blob/master/img/kaplan_meier/style_modifications.png)
+![kaplan meier style modifications](https://github.com/RhoInc/sas-sgplot/blob/master/img/kaplan_meier/style_modifications.png)
 
 And that's all there is to it. 
 
-Next page: [Grouped Bar Chart](https://github.com/srosanba/sas-sgplot/wiki/Grouped%20Bar%20Chart)
+Next page: [Grouped Bar Chart](https://github.com/RhoInc/sas-sgplot/wiki/Grouped%20Bar%20Chart)

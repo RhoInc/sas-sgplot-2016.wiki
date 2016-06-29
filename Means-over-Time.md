@@ -1,10 +1,10 @@
-The Means over Time plot will be developed in several steps. A succinct version of the code is available [here](https://github.com/srosanba/sas-sgplot/blob/master/src/means_over_time.sas). 
+The Means over Time plot will be developed in several steps. A succinct version of the code is available [here](https://github.com/RhoInc/sas-sgplot/blob/master/src/means_over_time.sas). 
 
 ## The Goal
 
 On this page we walk through the process of creating a means over time graph, complete with error bars and sample sizes. The end goal looks like this:
 
-![means over time the goal](https://github.com/srosanba/sas-sgplot/blob/master/img/means_over_time/the_goal.png)
+![means over time the goal](https://github.com/RhoInc/sas-sgplot/blob/master/img/means_over_time/the_goal.png)
 
 ## Dummy Data
 
@@ -34,13 +34,13 @@ data derive.adlb;
 run;
 ```
 
-![means over time dummy data](https://github.com/srosanba/sas-sgplot/blob/master/img/means_over_time/dummy_data.png)
+![means over time dummy data](https://github.com/RhoInc/sas-sgplot/blob/master/img/means_over_time/dummy_data.png)
 
 ## Means Only
 
 In this step we learn how to produce a "means only" plot.
 
-![means over time means only](https://github.com/srosanba/sas-sgplot/blob/master/img/means_over_time/means_only.png)
+![means over time means only](https://github.com/RhoInc/sas-sgplot/blob/master/img/means_over_time/means_only.png)
 
 In order to plot means over time we must first calculate means over time. Fortunately, there's a PROC for that.
 
@@ -92,13 +92,13 @@ proc sgplot data=mot10;
 run;
 ```
 
-![means over time means only](https://github.com/srosanba/sas-sgplot/blob/master/img/means_over_time/means_only.png)
+![means over time means only](https://github.com/RhoInc/sas-sgplot/blob/master/img/means_over_time/means_only.png)
 
 ## Make Nice Axes
 
 In this step we make the axes look nice.
 
-![means over time make nice axes](https://github.com/srosanba/sas-sgplot/blob/master/img/means_over_time/make_nice_axes.png)
+![means over time make nice axes](https://github.com/RhoInc/sas-sgplot/blob/master/img/means_over_time/make_nice_axes.png)
 
 First we create a label for the y-axis based on the variable `param`.
 
@@ -171,13 +171,13 @@ proc sgplot data=mot10;
 run;
 ```
 
-![means over time make nice axes](https://github.com/srosanba/sas-sgplot/blob/master/img/means_over_time/make_nice_axes.png)
+![means over time make nice axes](https://github.com/RhoInc/sas-sgplot/blob/master/img/means_over_time/make_nice_axes.png)
 
 ## Add Error Bars
 
 Next we add error bars to our plot.
 
-![means over time add error bars](https://github.com/srosanba/sas-sgplot/blob/master/img/means_over_time/add_error_bars.png)
+![means over time add error bars](https://github.com/RhoInc/sas-sgplot/blob/master/img/means_over_time/add_error_bars.png)
 
 We start by calculating the endpoints of the error bars.
 
@@ -211,7 +211,7 @@ proc sgplot data=mot20;
 run;
 ```
 
-![means over time bad error bars](https://github.com/srosanba/sas-sgplot/blob/master/img/means_over_time/bad_error_bars.png)
+![means over time bad error bars](https://github.com/RhoInc/sas-sgplot/blob/master/img/means_over_time/bad_error_bars.png)
 
 Notice how the error bars at each time point lay on top of one another. This can be remedied by adding the `groupdisplay=cluster` option to the `series` and `scatter` statements.
 
@@ -237,13 +237,13 @@ proc sgplot data=mot20;
 run;
 ```
 
-![means over time add error bars](https://github.com/srosanba/sas-sgplot/blob/master/img/means_over_time/add_error_bars.png)
+![means over time add error bars](https://github.com/RhoInc/sas-sgplot/blob/master/img/means_over_time/add_error_bars.png)
 
 ## Make Nice Legend
 
 Next we clean up the legend.
 
-![means over time make nice legend](https://github.com/srosanba/sas-sgplot/blob/master/img/means_over_time/make_nice_legend.png)
+![means over time make nice legend](https://github.com/RhoInc/sas-sgplot/blob/master/img/means_over_time/make_nice_legend.png)
 
 First we identify all `trtpn` and `trtp` combinations, applying the resulting format to the `trtpn` variables.
 
@@ -293,13 +293,13 @@ proc sgplot data=mot20;
 run;
 ```
 
-![means over time make nice legend](https://github.com/srosanba/sas-sgplot/blob/master/img/means_over_time/make_nice_legend.png)
+![means over time make nice legend](https://github.com/RhoInc/sas-sgplot/blob/master/img/means_over_time/make_nice_legend.png)
 
 ## Add Sample Sizes
 
 The next-to-last step is to add the sample sizes at each time point.
 
-![means over time sample sizes](https://github.com/srosanba/sas-sgplot/blob/master/img/means_over_time/sample_sizes.png)
+![means over time sample sizes](https://github.com/RhoInc/sas-sgplot/blob/master/img/means_over_time/sample_sizes.png)
 
 We use the variable `n` to create a new variable `xatn`, complete with a format to prevent missing values to from showing up as a dot.
 
@@ -339,13 +339,13 @@ proc sgplot data=mot30;
 run;
 ```
 
-![means over time sample sizes](https://github.com/srosanba/sas-sgplot/blob/master/img/means_over_time/sample_sizes.png)
+![means over time sample sizes](https://github.com/RhoInc/sas-sgplot/blob/master/img/means_over_time/sample_sizes.png)
 
 ## Style Modifications
 
 As a final step, we perform some style modifications to change colors, symbols, and fonts.
 
-![means over time style modifications](https://github.com/srosanba/sas-sgplot/blob/master/img/means_over_time/style_modifications.png)
+![means over time style modifications](https://github.com/RhoInc/sas-sgplot/blob/master/img/means_over_time/style_modifications.png)
 
 The simplest way to change colors and symbols for grouped data is with the `%modstyle` macro. Here we use the style `rtf` to create a new style named `motstyle0`.
 
@@ -392,8 +392,8 @@ run;
 ods rtf close;
 ```
 
-![means over time style modifications](https://github.com/srosanba/sas-sgplot/blob/master/img/means_over_time/style_modifications.png)
+![means over time style modifications](https://github.com/RhoInc/sas-sgplot/blob/master/img/means_over_time/style_modifications.png)
 
 And that's all there is to it. 
 
-Next page: [Kaplan Meier](https://github.com/srosanba/sas-sgplot/wiki/Kaplan%20Meier)
+Next page: [Kaplan Meier](https://github.com/RhoInc/sas-sgplot/wiki/Kaplan%20Meier)

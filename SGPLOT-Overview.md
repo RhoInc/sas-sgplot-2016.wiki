@@ -22,7 +22,7 @@ proc sgplot data=sashelp.cars;
 run;
 ```
 
-![sgplot scatter](https://github.com/srosanba/sas-sgplot/blob/master/img/sgplot_scatter.png)
+![sgplot scatter](https://github.com/RhoInc/sas-sgplot/blob/master/img/sgplot_scatter.png)
 
 ## Customization
 
@@ -34,7 +34,7 @@ proc sgplot data=sashelp.cars;
 run;
 ```
 
-![sgplot markerattrs](https://github.com/srosanba/sas-sgplot/blob/master/img/sgplot_markerattrs.png)
+![sgplot markerattrs](https://github.com/RhoInc/sas-sgplot/blob/master/img/sgplot_markerattrs.png)
 
 ## Axis Customization
 
@@ -47,7 +47,7 @@ proc sgplot data=sashelp.cars;
 run;
 ```
 
-![sgplot yaxis](https://github.com/srosanba/sas-sgplot/blob/master/img/sgplot_yaxis.png)
+![sgplot yaxis](https://github.com/RhoInc/sas-sgplot/blob/master/img/sgplot_yaxis.png)
 
 ## Legend Customization
 
@@ -64,7 +64,7 @@ proc sgplot data=cars;
 run;
 ```
 
-![sgplot group](https://github.com/srosanba/sas-sgplot/blob/master/img/sgplot_group.png)
+![sgplot group](https://github.com/RhoInc/sas-sgplot/blob/master/img/sgplot_group.png)
 
 Use the `keylegend` statement to customize the appearance of the legend. 
 
@@ -80,7 +80,7 @@ proc sgplot data=cars;
 run;
 ```
 
-![sgplot keylegend](https://github.com/srosanba/sas-sgplot/blob/master/img/sgplot_keylegend.png)
+![sgplot keylegend](https://github.com/RhoInc/sas-sgplot/blob/master/img/sgplot_keylegend.png)
 
 ## Saving Output
 
@@ -97,7 +97,7 @@ run;
 ods pdf close;
 ```
 
-![sgplot pdf](https://github.com/srosanba/sas-sgplot/blob/master/img/sgplot_pdf.png)
+![sgplot pdf](https://github.com/RhoInc/sas-sgplot/blob/master/img/sgplot_pdf.png)
 
 On the other hand, if you want to create a PNG file, you need to use a combination of the `ods listing` and `ods graphics` statements.
 
@@ -110,7 +110,7 @@ proc sgplot data=sashelp.cars;
 run;
 ```
 
-![sgplot png](https://github.com/srosanba/sas-sgplot/blob/master/img/sgplot_png.png)
+![sgplot png](https://github.com/RhoInc/sas-sgplot/blob/master/img/sgplot_png.png)
 
 ## Compatible Plot Types
 
@@ -123,8 +123,8 @@ proc sgplot data=sashelp.cars;
 run;
 ```
 
-![sgplot compatible](https://github.com/srosanba/sas-sgplot/blob/master/img/sgplot_compatible.png)
+![sgplot compatible](https://github.com/RhoInc/sas-sgplot/blob/master/img/sgplot_compatible.png)
 
 Not that you often have occasion to combine these two plot types, but it's an example.
 
-Next page: [Means over Time](https://github.com/srosanba/sas-sgplot/wiki/Means%20over%20Time)
+Next page: [Means over Time](https://github.com/RhoInc/sas-sgplot/wiki/Means%20over%20Time)
