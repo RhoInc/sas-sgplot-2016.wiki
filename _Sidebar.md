@@ -1,5 +1,6 @@
 [Home](Home)
 - [SGPLOT Overview](https://github.com/RhoInc/sas-sgplot/wiki/Home#sgplot-overview)
+- [Plot Statements](https://github.com/RhoInc/sas-sgplot/wiki/Home#plot-statements)
 - [Marker Customization](https://github.com/RhoInc/sas-sgplot/wiki/Home#marker-customization)
 - [Axis Customization](https://github.com/RhoInc/sas-sgplot/wiki/Home#axis-customization)
 - [Legend Customization](https://github.com/RhoInc/sas-sgplot/wiki/Home#legend-customization)
