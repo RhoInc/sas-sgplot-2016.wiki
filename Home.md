@@ -53,7 +53,7 @@ run;
 
 ## Legend Customization
 
-If you add the `group=` option to your `scatter` statement you will get a legend under your plot. 
+If you add the `group=` option to your `scatter` statement, you will get a legend under your plot. 
 
 ```
 proc sort data=sashelp.cars out=cars;
