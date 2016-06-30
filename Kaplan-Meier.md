@@ -34,7 +34,7 @@ In this step we learn how to produce a "curve only" plot.
 
 ![kaplan meier curve only](https://github.com/RhoInc/sas-sgplot/blob/master/img/kaplan_meier/curve_only.png)
 
-In order to plot Kaplan Meier we must first calculate Kaplan Meier statistics. Fortunately, there's a PROC for that. 
+In order to plot Kaplan Meier, we must first calculate Kaplan Meier statistics. Fortunately, there's a PROC for that. 
 
 ```
 proc sort data=derive.adtte out=km00;
@@ -54,7 +54,7 @@ run;
 
 Note: we turned on `ods graphics` and choose the `ods output` data object `survivalplot` over the more traditional data object `productlimitestimates`. This is motivated by the desire to add number at risk later in the process.
 
-If we are going to produce a figure for a commercial study it is probably going to need to be saved as an RTF file. The typical `options`, `ods graphics`, and `ods rtf` statements that surround the `sgplot` code are as follows:
+If we are going to produce a figure for a commercial study, it is probably going to need to be saved as an RTF file. The typical `options`, `ods graphics`, and `ods rtf` statements that surround the `sgplot` code are as follows:
 
 ```
 options 
@@ -90,7 +90,7 @@ run;
 
 ## Make Nice Axes
 
-In this step we make the axes look nice.
+In this step, we make the axes look nice.
 
 ![kaplan meier make nice axes](https://github.com/RhoInc/sas-sgplot/blob/master/img/kaplan_meier/make_nice_axes.png)
 
@@ -290,7 +290,7 @@ run;
 
 ![kaplan meier at risk data](https://github.com/RhoInc/sas-sgplot/blob/master/img/kaplan_meier/at_risk_data.png)
 
-We use the variable `atrisk` to create a new variable `xatn`, complete with a format to prevent missing values to from showing up as a dot.
+We use the variable `atrisk` to create a new variable `xatn`, complete with a format to prevent missing values from showing up as a dot.
 
 ```
 proc format;
