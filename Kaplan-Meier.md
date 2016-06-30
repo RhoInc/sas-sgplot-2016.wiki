@@ -357,7 +357,9 @@ proc template;
    define style styles.kmstyle;
       parent=styles.kmstyle0;
       class GraphFonts /
-         fontfamily = "Courier New, <MTserif>, <serif>"
+         "GraphDataFont"  = ("Courier New, <MTserif>, <serif>", 7pt)
+         "GraphValueFont" = ("Courier New, <MTserif>, <serif>", 9pt)
+         "GraphLabelFont" = ("Courier New, <MTserif>, <serif>",10pt)
          ;
    end;
 run;
