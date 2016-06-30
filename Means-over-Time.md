@@ -366,7 +366,9 @@ proc template;
    define style styles.motstyle;
       parent=styles.motstyle0;
       class GraphFonts /
-         fontfamily = "Courier New, <MTserif>, <serif>"
+         "GraphDataFont"  = ("Courier New, <MTserif>, <serif>", 7pt)
+         "GraphValueFont" = ("Courier New, <MTserif>, <serif>", 9pt)
+         "GraphLabelFont" = ("Courier New, <MTserif>, <serif>",10pt)
          ;
    end;
 run;
