@@ -2,7 +2,7 @@ The Means over Time plot will be developed in several steps. A succinct version 
 
 ## The Goal
 
-On this page we walk through the process of creating a means over time graph, complete with error bars and sample sizes. The end goal looks like this:
+On this page, we walk through the process of creating a means over time graph, complete with error bars and sample sizes. The end goal looks like this:
 
 ![means over time the goal](https://github.com/RhoInc/sas-sgplot/blob/master/img/means_over_time/the_goal.png)
 
@@ -38,11 +38,11 @@ run;
 
 ## Means Only
 
-In this step we learn how to produce a "means only" plot.
+In this step, we learn how to produce a "means only" plot.
 
 ![means over time means only](https://github.com/RhoInc/sas-sgplot/blob/master/img/means_over_time/means_only.png)
 
-In order to plot means over time we must first calculate means over time. Fortunately, there's a PROC for that.
+In order to plot means over time, we must first calculate means over time. Fortunately, there's a PROC for that.
 
 ```
 proc sort data=derive.adlb out=mot00;
@@ -57,7 +57,7 @@ proc means data=mot00 noprint;
 run;
 ```
 
-If we are going to produce a figure for a commercial study it is probably going to need to be saved as an RTF file. The typical `options`, `ods graphics`, and `ods rtf` statements that surround the `sgplot` code are as follows:
+If we are going to produce a figure for a commercial study, it is probably going to need to be saved as an RTF file. The typical `options`, `ods graphics`, and `ods rtf` statements that surround the `sgplot` code are as follows:
 
 ```
 options 
@@ -96,7 +96,7 @@ run;
 
 ## Make Nice Axes
 
-In this step we make the axes look nice.
+In this step, we make the axes look nice.
 
 ![means over time make nice axes](https://github.com/RhoInc/sas-sgplot/blob/master/img/means_over_time/make_nice_axes.png)
 
