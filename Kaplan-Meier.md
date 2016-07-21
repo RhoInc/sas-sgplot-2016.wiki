@@ -1,3 +1,15 @@
+## Contents
+
+1. <a href="#The-Goal">The Goal</a>
+1. <a href="#Dummy-Data">Dummy Data</a>
+1. <a href="#Curve-Only">Curve Only</a>
+1. <a href="#Make Nice Axes">Make Nice Axes</a>
+1. <a href="#Add-Censor-Symbols">Add Censor Symbols</a>
+1. <a href="#Make-Nice-Legend">Make Nice Legend</a>
+1. <a href="#Add-Censor-Legend">Add Censor Legend</a>
+1. <a href="#Add-Number-at-Risk">Add Number at Risk</a>
+1. <a href="#Style-Modifications">Style Modifications</a>
+
 The Kaplan Meier plot will be developed in several steps. A succinct version of the code is available [here](https://github.com/RhoInc/sas-sgplot/blob/master/src/kaplan_meier.sas). 
 
 ## The Goal
