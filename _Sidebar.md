@@ -1,20 +1,8 @@
 [Home](Home)
-- [SGPLOT Overview](https://github.com/RhoInc/sas-sgplot/wiki/Home#sgplot-overview)
-- [Plot Statements](https://github.com/RhoInc/sas-sgplot/wiki/Home#plot-statements)
-- [Marker Customization](https://github.com/RhoInc/sas-sgplot/wiki/Home#marker-customization)
-- [Axis Customization](https://github.com/RhoInc/sas-sgplot/wiki/Home#axis-customization)
-- [Legend Customization](https://github.com/RhoInc/sas-sgplot/wiki/Home#legend-customization)
-- [Saving Output](https://github.com/RhoInc/sas-sgplot/wiki/Home#saving-output)
-- [Compatible Plot Types](https://github.com/RhoInc/sas-sgplot/wiki/Home#compatible-plot-types)
+
+Examples
 
 [Means over Time](Means over Time)
-- [Dummy Data](https://github.com/RhoInc/sas-sgplot/wiki/Means-over-Time#dummy-data)
-- [Means Only](https://github.com/RhoInc/sas-sgplot/wiki/Means-over-Time#means-only)
-- [Make Nice Axes](https://github.com/RhoInc/sas-sgplot/wiki/Means-over-Time#make-nice-axes)
-- [Add Error Bars](https://github.com/RhoInc/sas-sgplot/wiki/Means-over-Time#add-error-bars)
-- [Make Nice Legend](https://github.com/RhoInc/sas-sgplot/wiki/Means-over-Time#make-nice-legend)
-- [Add Sample Sizes](https://github.com/RhoInc/sas-sgplot/wiki/Means-over-Time#add-sample-sizes)
-- [Style Modifications](https://github.com/RhoInc/sas-sgplot/wiki/Means-over-Time#style-modifications)
 
 [Kaplan-Meier](Kaplan-Meier)
 - [Dummy Data](https://github.com/RhoInc/sas-sgplot/wiki/Kaplan-Meier#dummy-data)
