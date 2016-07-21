@@ -12,12 +12,14 @@
 
 The Kaplan Meier plot will be developed in several steps. A succinct version of the code is available [here](https://github.com/RhoInc/sas-sgplot/blob/master/src/kaplan_meier.sas). 
 
+<a name="The-Goal"/>
 ## The Goal
 
 On this page we walk through the process of creating a Kaplan Meier graph, complete with censoring symbols and the number of subjects at risk at each time point. The end goal looks like this:
 
 ![kaplan meier the goal](https://github.com/RhoInc/sas-sgplot/blob/master/img/kaplan_meier/the_goal.png)
 
+<a name="Dummy-Data"/>
 ## Dummy Data
 
 The dummy data used to produce this plot was created with the following data step. This data step is only included for the sake of completeness. Do **not** read, study, or obsess over this data step!
@@ -40,6 +42,7 @@ run;
 
 ![kaplan meier dummy data](https://github.com/RhoInc/sas-sgplot/blob/master/img/kaplan_meier/dummy_data.png)
 
+<a name="Curve-Only"/>
 ## Curve Only
 
 In this step we learn how to produce a "curve only" plot.
@@ -100,6 +103,7 @@ run;
 
 ![kaplan meier curve only](https://github.com/RhoInc/sas-sgplot/blob/master/img/kaplan_meier/curve_only.png)
 
+<a name="Make-Nice-Axes"/>
 ## Make Nice Axes
 
 In this step, we make the axes look nice.
@@ -173,6 +177,7 @@ run;
 
 ![kaplan meier make nice axes](https://github.com/RhoInc/sas-sgplot/blob/master/img/kaplan_meier/make_nice_axes.png)
 
+<a name="Add-Censor-Symbols"/>
 ## Add Censor Symbols
 
 Next we add censor symbols to our plot.
@@ -200,6 +205,7 @@ run;
 
 ![kaplan meier add censor symbols](https://github.com/RhoInc/sas-sgplot/blob/master/img/kaplan_meier/add_censor_symbols.png)
 
+<a name="Make-Nice-Legend"/>
 ## Make Nice Legend
 
 Next we clean up the legend.
@@ -251,6 +257,7 @@ run;
 
 ![kaplan meier make nice legend](https://github.com/RhoInc/sas-sgplot/blob/master/img/kaplan_meier/make_nice_legend.png)
 
+<a name="Add-Censor-Legend"/>
 ## Add Censor Legend
 
 Next we add a secondary legend for the censor symbols.
@@ -281,6 +288,7 @@ proc sgplot data=km10;
 run;
 ```
 
+<a name="Add-Number-at-Risk"/>
 ## Add Number at Risk
 
 The next-to-last step is to add the number at risk at each time point.
@@ -345,6 +353,7 @@ run;
 
 ![kaplan meier add at risk](https://github.com/RhoInc/sas-sgplot/blob/master/img/kaplan_meier/add_at_risk.png)
 
+<a name="Style-Modifications"/>
 ## Style Modifications
 
 As a final step, we perform some style modifications to change colors and fonts.
