@@ -1,3 +1,14 @@
+## Contents
+
+1. <a href="#The-Goal">The Goal</a>
+1. <a href="#Dummy-Data">Dummy Data</a>
+1. <a href="#Means-Only">Means Only</a>
+1. <a href="#Make-Nice-Axes">Make Nice Axes</a>
+1. <a href="#Add-Error-Bars">Add Error Bars</a>
+1. <a href="#Make-Nice-Legend">Make Nice Legend</a>
+1. <a href="#Add-Sample-Sizes">Add Sample Sizes</a>
+1. <a href="#Style-Modifications">Style Modifications</a>
+
 The Means over Time plot will be developed in several steps. A succinct version of the code is available [here](https://github.com/RhoInc/sas-sgplot/blob/master/src/means_over_time.sas). 
 
 ## The Goal
