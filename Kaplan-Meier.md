@@ -3,7 +3,7 @@
 1. <a href="#The-Goal">The Goal</a>
 1. <a href="#Dummy-Data">Dummy Data</a>
 1. <a href="#Curve-Only">Curve Only</a>
-1. <a href="#Make Nice Axes">Make Nice Axes</a>
+1. <a href="#Make-Nice-Axes">Make Nice Axes</a>
 1. <a href="#Add-Censor-Symbols">Add Censor Symbols</a>
 1. <a href="#Make-Nice-Legend">Make Nice Legend</a>
 1. <a href="#Add-Censor-Legend">Add Censor Legend</a>
