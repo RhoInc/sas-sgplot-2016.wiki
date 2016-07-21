@@ -11,12 +11,14 @@
 
 The Means over Time plot will be developed in several steps. A succinct version of the code is available [here](https://github.com/RhoInc/sas-sgplot/blob/master/src/means_over_time.sas). 
 
+<a name="The-Goal"/>
 ## The Goal
 
 On this page, we walk through the process of creating a means over time graph, complete with error bars and sample sizes. The end goal looks like this:
 
 ![means over time the goal](https://github.com/RhoInc/sas-sgplot/blob/master/img/means_over_time/the_goal.png)
 
+<a name="Dummy-Data"/>
 ## Dummy Data
 
 The dummy data used to produce this plot was created with the following data step. This data step is only included for the sake of completeness. Do **not** read, study, or obsess over this data step!
@@ -47,6 +49,7 @@ run;
 
 ![means over time dummy data](https://github.com/RhoInc/sas-sgplot/blob/master/img/means_over_time/dummy_data.png)
 
+<a name="Means-Only"/>
 ## Means Only
 
 In this step, we learn how to produce a "means only" plot.
@@ -105,6 +108,7 @@ run;
 
 ![means over time means only](https://github.com/RhoInc/sas-sgplot/blob/master/img/means_over_time/means_only.png)
 
+<a name="Make-Nice-Axes"/>
 ## Make Nice Axes
 
 In this step, we make the axes look nice.
@@ -184,6 +188,7 @@ run;
 
 ![means over time make nice axes](https://github.com/RhoInc/sas-sgplot/blob/master/img/means_over_time/make_nice_axes.png)
 
+<a name="Add-Error-Bars"/>
 ## Add Error Bars
 
 Next we add error bars to our plot.
@@ -250,6 +255,7 @@ run;
 
 ![means over time add error bars](https://github.com/RhoInc/sas-sgplot/blob/master/img/means_over_time/add_error_bars.png)
 
+<a name="Make-Nice-Legend"/>
 ## Make Nice Legend
 
 Next we clean up the legend.
@@ -306,6 +312,7 @@ run;
 
 ![means over time make nice legend](https://github.com/RhoInc/sas-sgplot/blob/master/img/means_over_time/make_nice_legend.png)
 
+<a name="Add-Sample-Sizes"/>
 ## Add Sample Sizes
 
 The next-to-last step is to add the sample sizes at each time point.
@@ -352,6 +359,7 @@ run;
 
 ![means over time sample sizes](https://github.com/RhoInc/sas-sgplot/blob/master/img/means_over_time/sample_sizes.png)
 
+<a name="Style-Modifications"/>
 ## Style Modifications
 
 As a final step, we perform some style modifications to change colors, symbols, and fonts.
