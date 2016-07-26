@@ -1,6 +1,6 @@
 ## Contents
 
-1. <a href="#Overview">Overview</a>
+1. <a href="https://github.com/RhoInc/sas-sgplot/wiki/Home#Overview">Overview</a>
 1. <a href="#Plot-Statements">Plot Statements</a>
 1. <a href="#Marker-Customization">Marker Customization</a>
 1. <a href="#Axis-Customization">Axis Customization</a>
