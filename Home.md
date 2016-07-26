@@ -8,6 +8,7 @@
 1. <a href="#Saving-Output">Saving Output</a>
 1. <a href="#Compatible-Plot-Types">Compatible Plot Types</a>
 
+<a name="Overview"/>
 ## Overview
 
 SGPLOT is the sliver of ODS Graphics technology that provides the right balance between ease of use and customizability. The majority of the content discussed in this wiki revolves around SGPLOT. Once you master this content, then you can step up to GTL and really get serious (we're talking PIE charts!!!). But, for now, we will content ourselves with SGPLOT.
