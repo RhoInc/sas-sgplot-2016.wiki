@@ -9,4 +9,4 @@ Examples
 
 Etcetera
 
-*[Saving Output](https://github.com/RhoInc/sas-sgplot/wiki/Saving-Output)
+* [Saving Output](https://github.com/RhoInc/sas-sgplot/wiki/Saving-Output)
