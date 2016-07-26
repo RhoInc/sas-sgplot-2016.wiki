@@ -39,6 +39,8 @@ run;
 ods rtf close;
 ```
 
+![ods sandwich 1](https://github.com/RhoInc/sas-sgplot/blob/master/img/saving_output/ods_sandwich_1.png)
+
 In practice we have to put several other fiddly bits before and after the two `ods rtf` statements.
 
 ```
@@ -73,6 +75,8 @@ ods listing;
 ods results on;
 ```
 
+![ods sandwich 2](https://github.com/RhoInc/sas-sgplot/blob/master/img/saving_output/ods_sandwich_2.png)
+
 Much of the above is self-explanatory (e.g., `noborder`). The items that could stand additional explanation are:
 
 - `imagefmt=png`
@@ -105,6 +109,8 @@ run;
    ,Style=Table
    );
 ```
+
+![rhotables4](https://github.com/RhoInc/sas-sgplot/blob/master/img/saving_output/rhotables4.png)
 
 Gotcha: In RhoTables3 we would pass a zero-record dataset to the macro. In RhoTables4 you must pass a one-record dataset to the macro. Ours is not to wonder why...
 
