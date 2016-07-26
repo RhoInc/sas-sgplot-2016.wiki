@@ -105,7 +105,7 @@ run;
 *---------- RhoTables call ----------;
 %RhoTables4
    (Data=dummy
-   ,Out=&pgmdir\FIG_TAA.rtf
+   ,Out=&pgmdir\&tbl..rtf
    ,Style=Table
    );
 ```
