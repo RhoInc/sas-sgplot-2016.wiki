@@ -15,6 +15,7 @@ SGPLOT is the sliver of ODS Graphics technology that provides the right balance 
 
 If you're fond of conference papers, there is an excellent paper from SGF 2012 titled [Graphing Made Easy with SG Procedures](http://support.sas.com/resources/papers/proceedings12/259-2012.pdf). But, this is a wiki, so we will be briefer than a conference paper. Maybe you can read the paper after you've read the wiki.
 
+<a name="Plot-Statements"/>
 ## Plot Statements
 
 The SGPLOT procedure is capable of producing scatter plots, series plots, bar charts, and many other chart types. A gallery of SGPLOT examples is available [here](https://support.sas.com/sassamples/graphgallery/PROC_SGPLOT.html). A list of the complete set of SGPLOT plot types for v9.4 is available [here](http://support.sas.com/documentation/cdl/en/grstatproc/67909/HTML/default/viewer.htm#n0yjdd910dh59zn1toodgupaj4v9.htm). 
@@ -37,6 +38,7 @@ run;
 
 ![sgplot scatter](https://github.com/RhoInc/sas-sgplot/blob/master/img/sgplot_scatter.png)
 
+<a name="Marker-Customization"/>
 ## Marker Customization
 
 Basic customization can be performed using options on the plot statements. For instance, the appearance of the markers is controlled by the `markerattrs=` option. In this example we use the `color=` sub-option to make the markers purple.
@@ -49,6 +51,7 @@ run;
 
 ![sgplot markerattrs](https://github.com/RhoInc/sas-sgplot/blob/master/img/sgplot_markerattrs.png)
 
+<a name="Axis-Customization"/>
 ## Axis Customization
 
 Use the `yaxis` and `xaxis` statements to customize the appearance of axes. Note that there is no slash on an axis statement. 
@@ -62,6 +65,7 @@ run;
 
 ![sgplot yaxis](https://github.com/RhoInc/sas-sgplot/blob/master/img/sgplot_yaxis.png)
 
+<a name="Legend-Customization"/>
 ## Legend Customization
 
 If you add the `group=` option to your `scatter` statement, you will get a legend under your plot. 
@@ -95,6 +99,7 @@ run;
 
 ![sgplot keylegend](https://github.com/RhoInc/sas-sgplot/blob/master/img/sgplot_keylegend.png)
 
+<a name="Saving-Output"/>
 ## Saving Output
 
 There are a couple of different ways to save your output. If you want to create a PDF, RTF, or HTML file, then you just need to make yourself an ODS sandwich.
@@ -125,6 +130,7 @@ run;
 
 ![sgplot png](https://github.com/RhoInc/sas-sgplot/blob/master/img/sgplot_png.png)
 
+<a name="Compatible-Plot-Types"/>
 ## Compatible Plot Types
 
 Certain plot types can be combined in a single plot. For instance, `histogram` plots can be combined with `density` plots.
