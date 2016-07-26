@@ -135,5 +135,7 @@ run;
 ```
 
 Zoomed Out
+![svg zoomed out](https://github.com/RhoInc/sas-sgplot/blob/master/img/saving_output/svg_zoomed_out.png)
 
 Zoomed In
+![svg zoomed in](https://github.com/RhoInc/sas-sgplot/blob/master/img/saving_output/svg_zoomed_out.png)
