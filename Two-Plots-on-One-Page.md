@@ -71,10 +71,10 @@ ods results on;
 ```
 
 Linear Scale 
-![rt4 left](https://github.com/RhoInc/sas-sgplot/blob/master/img/one_by_two/rtf_left.png)
+![rt4 left](https://github.com/RhoInc/sas-sgplot/blob/master/img/one_by_two/rt4_left.png)
 
 Log Scale
-![rt4 right](https://github.com/RhoInc/sas-sgplot/blob/master/img/one_by_two/rtf_right.png)
+![rt4 right](https://github.com/RhoInc/sas-sgplot/blob/master/img/one_by_two/rt4_right.png)
 
 We now use RhoTables and with two column definitions: `Def1` for the left/linear plot and `Def2` for the right/log plot.
 
