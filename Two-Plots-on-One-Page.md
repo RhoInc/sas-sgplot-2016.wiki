@@ -291,7 +291,7 @@ proc template;
 run;
 ```
 
-Now we just pull the middle 3 lines out of both the left and right programs and insert them into the above shell. After a small amount of aesthetic formatting you end up with: 
+Now we just pull the middle 3 lines out of both the left and right programs and insert them into the above shell.  
 
 ```
 proc template;
@@ -301,29 +301,14 @@ proc template;
          layout gridded / columns=2;
 
             *--- start code for left plot ---;
-            layout overlay / 
-                  yaxisopts=(labelFitPolicy=Split) 
-                  y2axisopts=(labelFitPolicy=Split)
-                  ;
-               ScatterPlot X=Horsepower Y=EngineSize / 
-                  primary=true 
-                  LegendLabel="Engine Size (L)" 
-                  NAME="SCATTER"
-                  ;
+            layout overlay / yaxisopts=(labelFitPolicy=Split) y2axisopts=(labelFitPolicy=Split);
+               ScatterPlot X=Horsepower Y=EngineSize / primary=true LegendLabel="Engine Size (L)" NAME="SCATTER";
             endlayout;
             *--- end code for left plot ---;
 
             *--- start code for right plot ---;
-            layout overlay / 
-                  y2axisopts=(labelFitPolicy=Split) 
-                  yaxisopts=( labelFitPolicy=Split type=log ) 
-                  y2axisopts=(labelFitPolicy=Split)
-                  ;
-               ScatterPlot X=Horsepower Y=EngineSize / 
-                  primary=true 
-                  LegendLabel="Engine Size (L)" 
-                  NAME="SCATTER"
-                  ;
+            layout overlay / y2axisopts=(labelFitPolicy=Split) yaxisopts=( labelFitPolicy=Split type=log ) y2axisopts=(labelFitPolicy=Split);
+               ScatterPlot X=Horsepower Y=EngineSize / primary=true LegendLabel="Engine Size (L)" NAME="SCATTER";
             endlayout;
             *--- end code for right plot ---;
 
