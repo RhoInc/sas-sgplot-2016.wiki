@@ -5,7 +5,7 @@
 1. <a href="#RhoTables4">RhoTables4</a>
 1. <a href="#Scalable-Vector-Graphics">Scalable Vector Graphics</a>
 
-While ODS Graphics allows for a ton of different ways to capture output, at Rho we generally only have to worry about a few different variations.
+While ODS Graphics facilitate a ton of different ways to capture output, at Rho we generally only have to worry about a few different variations.
 
 <a name="Setup"/>
 ## Setup
