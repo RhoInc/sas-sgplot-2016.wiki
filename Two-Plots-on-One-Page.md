@@ -300,17 +300,15 @@ proc template;
 
          layout gridded / columns=2;
 
-            *--- start code for left plot ---;
+            *--- code for left plot ---;
             layout overlay / yaxisopts=(labelFitPolicy=Split) y2axisopts=(labelFitPolicy=Split);
                ScatterPlot X=Horsepower Y=EngineSize / primary=true LegendLabel="Engine Size (L)" NAME="SCATTER";
             endlayout;
-            *--- end code for left plot ---;
 
-            *--- start code for right plot ---;
+            *--- code for right plot ---;
             layout overlay / y2axisopts=(labelFitPolicy=Split) yaxisopts=( labelFitPolicy=Split type=log ) y2axisopts=(labelFitPolicy=Split);
                ScatterPlot X=Horsepower Y=EngineSize / primary=true LegendLabel="Engine Size (L)" NAME="SCATTER";
             endlayout;
-            *--- end code for right plot ---;
 
          endlayout;
 
