@@ -277,6 +277,7 @@ In GTL you can use the `LAYOUT GRIDDED` statement along with the `COLUMNS=2` opt
 proc template;
    define statgraph onebytwo;
       begingraph;
+
          layout gridded / columns=2;
 
             *--- insert code for first plot here ---;
@@ -284,6 +285,7 @@ proc template;
             *--- insert code for second plot here ---;
 
          endlayout;
+
       endgraph;
    end;
 run;
@@ -295,6 +297,7 @@ Now we just pull the middle 3 lines out of both the left and right programs and 
 proc template;
    define statgraph onebytwo;
       begingraph;
+
          layout gridded / columns=2;
 
             *--- start code for left plot ---;
@@ -325,6 +328,7 @@ proc template;
             *--- end code for right plot ---;
 
          endlayout;
+
       endgraph;
    end;
 run;
