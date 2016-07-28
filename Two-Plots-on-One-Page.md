@@ -70,10 +70,10 @@ ods listing;
 ods results on;
 ```
 
-Linear Scale 
+Linear Scale <br>
 ![rt4 left](https://github.com/RhoInc/sas-sgplot/blob/master/img/one_by_two/rt4_left.png)
 
-Log Scale
+Log Scale <br>
 ![rt4 right](https://github.com/RhoInc/sas-sgplot/blob/master/img/one_by_two/rt4_right.png)
 
 We now use RhoTables and with two column definitions: `Def1` for the left/linear plot and `Def2` for the right/log plot.
@@ -114,10 +114,10 @@ We begin by creating PNG files for each individual plot.
 ```
 ```
 
-Linear Scale
+Linear Scale <br>
 ![greplay left](https://github.com/RhoInc/sas-sgplot/blob/master/img/one_by_two/greplay_left.png)
 
-Log Scale
+Log Scale <br>
 ![greplay right](https://github.com/RhoInc/sas-sgplot/blob/master/img/one_by_two/greplay_right.png)
 
 Next we create GSLIDE output for each individual plot. Note that this output is not a PNG or RTF or any other external file type. It is a catalog entry within SAS. There are ways to get at it and look at it, but we don't really care about that. It is enough for us to simply create the GSLIDE output in the catalog and know that it's there. Embrace the mystery!
