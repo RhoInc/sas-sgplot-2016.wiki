@@ -269,7 +269,7 @@ end;
 run;
 ```
 
-The first 3 lines and last 3 lines are not of interest. The middle the lines are what provide the details of how to produce the plot. 
+The first 3 lines and last 3 lines are not of interest. The middle 3 lines are what provide the details of how to produce the plot. 
 
 In GTL you can use the `LAYOUT GRIDDED` statement along with the `COLUMNS=2` option in order to specify two plots should be side-by-side.
 
