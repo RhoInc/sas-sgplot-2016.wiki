@@ -5,7 +5,7 @@
 1. <a href="#Produce-Individual-Pages">Produce Individual Pages</a>
 1. <a href="#Combine-Pages">Combine Pages</a>
 
-Producing multi-page plots with RhoTables is a bit tedious. First we must produce each page as a standalone RTF file. We then combine the standalone pages into one large RTF file.
+Producing multi-page plots with RhoTables is a bit tedious. First we must produce each page as a standalone RT4 output. We then combine the standalone outputs into one large RT4 output.
 
 <a name="Setup"/>
 ## Setup
@@ -24,6 +24,78 @@ run;
 <a name="Prep-for-Macro-Looping"/>
 ## Prep for Macro Looping
 
-Let's suppose that we want to generate one plot/page per origin (USA, Europe, Asia). We would begin by creating a suite of macro variables corresponding to each of these origins.
+We are going to produce a scatter plot of `enginesize` by `horsepower` one plot/page per `origin` (USA, Europe, Asia). We begin by creating a suite of macro variables corresponding to each of these origins. PROC SQL is quite handy for this purpose.
 
+```
+proc sql noprint;
+   select   distinct origin
+   into     :origin1-
+   from     cars
+   ;
+quit;
 
+%let origin_n = &sqlobs;
+```
+
+Next we us a macro loop to cycle over the origins. Within the macro loop we first create a plain RTF file. We then use RT4 to create an item part.
+
+```
+ods graphics / reset=all;
+
+options 
+   nodate 
+   nonumber
+   orientation=landscape
+   ;
+ods graphics /
+   imagefmt=png
+   height=6in
+   width=6in
+   noborder
+   ;
+
+%macro page();
+
+   %do i = 1 %to &origin_n;
+
+      *---------- capture plot in preliminary RTF file ----------;
+
+      ods results off;
+      ods listing close;
+      ods rtf file="&pgmdir\&tbl._Part&i._pre.rtf";
+
+      proc sgplot data=cars;
+         scatter y=enginesize x=horsepower;
+         where origin = "&&origin&i";
+      run;
+
+      ods rtf close;
+      ods listing;
+      ods results on;
+
+      *---------- use RT4 ItemPart feature ----------;
+
+      data dummy;
+         x = " ";
+      run;
+
+      %let Def1 = COL|1|C|%rt4pic(&pgmdir\&tbl._Part&i._pre.rtf)|wid(135);
+
+      %RhoTables4
+         (Data=dummy
+         ,Out=&pgmdir/&tbl._Part&i..rtf
+         ,Style=Table
+         ,ItemName=&tbl
+         ,ItemPart=&i
+         );
+
+   %end;
+
+%mend page;
+
+%page();
+```
+
+This macro loop will yield three separate RT4 outputs: FIG_TAC_Part1.rtf, FIG_TAC_Part2.rtf, and FIG_TAC_Part3.rtf.
+
+Our last step is to combine these parts into one item. And as soon as I hear back from the support team, I'll show you how exactly to do that. 
