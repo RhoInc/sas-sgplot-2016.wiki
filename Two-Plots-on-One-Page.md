@@ -345,3 +345,5 @@ ods results on;
 ```
 
 ![gtl combined](https://github.com/RhoInc/sas-sgplot/blob/master/img/one_by_two/gtl_combined.png)
+
+This SGRENDER step leaves us with a plain ole RTF file. We will leave the final RhoTables step as an exercise for the reader. 
