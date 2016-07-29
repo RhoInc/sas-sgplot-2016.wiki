@@ -24,7 +24,7 @@ run;
 <a name="Prep-for-Macro-Looping"/>
 ## Prep for Macro Looping
 
-We are going to produce a scatter plot of `enginesize` by `horsepower` one plot/page per `origin` (USA, Europe, Asia). We begin by creating a suite of macro variables corresponding to each of these origins. PROC SQL is quite handy for this purpose.
+We are going to produce a set of scatter plots of `enginesize` by `horsepower` with one plot/page per `origin` (USA, Europe, Asia). We begin by creating a suite of macro variables corresponding to each value of `origin`. PROC SQL is quite handy for this purpose.
 
 ```
 proc sql noprint;
@@ -36,6 +36,8 @@ quit;
 
 %let origin_n = &sqlobs;
 ```
+
+The macro variable `origin_n` tells us how many `origin` values there were. The macro variables `origin1`, `origin2`, and `origin3` contain the actual values.
 
 <a name="Produce-Individual-Pages"/>
 ## Produce Individual Pages
