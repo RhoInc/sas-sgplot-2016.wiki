@@ -37,6 +37,9 @@ quit;
 %let origin_n = &sqlobs;
 ```
 
+<a name="Produce-Individual-Pages"/>
+Produce Individual Pages
+
 Next we us a macro loop to cycle over the origins. Within the macro loop we first create a plain RTF file. We then use RT4 to create an item part.
 
 ```
@@ -97,5 +100,8 @@ ods graphics /
 ```
 
 This macro loop will yield three separate RT4 outputs: FIG_TAC_Part1.rtf, FIG_TAC_Part2.rtf, and FIG_TAC_Part3.rtf.
+
+<a name="Combine-Pages"/>
+## Combine Pages
 
 Our last step is to combine these parts into one item. And as soon as I hear back from the support team, I'll show you how exactly to do that. 
