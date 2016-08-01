@@ -255,7 +255,7 @@ ods listing;
 ods results on;
 ```
 
-This code creates two SAS files: `gtl_FIG_TAB_left.sas` and `gtl_FIG_TAB_left.sas`. Looking at the contents of the left file, we see the following:
+This code creates two SAS files: `gtl_FIG_TAB_left.sas` and `gtl_FIG_TAB_right.sas`. Looking at the contents of the left file, we see the following:
 
 ```
 proc template;
