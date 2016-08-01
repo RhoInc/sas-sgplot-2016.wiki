@@ -13,7 +13,7 @@
 
 SGPLOT is the sliver of ODS Graphics technology that provides the right balance between ease of use and customizability. The majority of the content discussed in this wiki revolves around SGPLOT. Once you master this content, then you can step up to GTL and really get serious (we're talking PIE charts!!!). But, for now, we will content ourselves with SGPLOT.
 
-If you're fond of conference papers, there is an excellent paper from SGF 2012 titled [Graphing Made Easy with SG Procedures](http://support.sas.com/resources/papers/proceedings12/259-2012.pdf). But, this is a wiki, so we will be briefer than a conference paper. Maybe you can read the paper after you've read the wiki.
+If you're fond of conference papers, there is an excellent paper from 2015 titled [Graphing Made Easy with SGPLOT and SGPANEL Procedures](http://support.sas.com/resources/papers/proceedings15/2441-2015.pdf). But, this is a wiki, so we will be briefer than a conference paper. Maybe you can read the paper after you've read the wiki.
 
 <a name="Plot-Statements"/>
 ## Plot Statements
