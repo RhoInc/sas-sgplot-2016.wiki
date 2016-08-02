@@ -103,7 +103,15 @@ ods graphics /
 
 This macro loop will yield three separate RT4 outputs: FIG_TAC_Part1.rtf, FIG_TAC_Part2.rtf, and FIG_TAC_Part3.rtf.
 
+![multipage parts individual ](https://github.com/RhoInc/sas-sgplot/blob/master/img/multipage/parts_individual.png)
+
 <a name="Combine-Pages"/>
 ## Combine Pages
 
-Our last step is to combine these parts into one item. And as soon as I hear back from the support team, I'll show you how exactly to do that. 
+Our last step is to combine these parts into one item. This is a one-liner in RT4.
+
+```
+%rt4CombineParts(Out=&pgmdir/&tbl..rtf);
+```
+
+![multipage parts individual ](https://github.com/RhoInc/sas-sgplot/blob/master/img/multipage/parts_combined.png)
