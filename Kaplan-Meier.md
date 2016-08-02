@@ -177,6 +177,8 @@ run;
 
 ![kaplan meier make nice axes](https://github.com/RhoInc/sas-sgplot/blob/master/img/kaplan_meier/make_nice_axes.png)
 
+The eagle-eyed observer will have noted the `valueshint` option in the `xaxis` statement. This option tells SGPLOT that the `values` list should not be used to determine the axis range, that it is only meant to communicate where tick marks should appear.
+ 
 <a name="Add-Censor-Symbols"/>
 ## Add Censor Symbols
 
