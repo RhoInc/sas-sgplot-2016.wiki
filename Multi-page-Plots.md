@@ -54,8 +54,8 @@ options
    ;
 ods graphics /
    imagefmt=png
-   height=6in
-   width=6in
+   height=4in
+   width=8in
    noborder
    ;
 
