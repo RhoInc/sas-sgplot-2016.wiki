@@ -106,18 +106,18 @@ run;
 
 Pretty straightforward, eh!?
 
+RhoTables4 also provides you with the ability to use the `LVL()` option to put multiple graphs on multiple rows. See the RhoTables4_User_Guide on BASESTAT for more details (towards the end of section 13.1.2).
+
 <a name="GREPLAY-Version"/>
 ## GREPLAY Version
 
-The above RhoTables method is nice and compact, but it has certain limitations. For instance, if you want to arrange the plots top and bottom (instead of left and right), you would not be able to do so with the RhoTables method.
-
-A more generic method for arranging multiple plots on a page is to use GREPLAY. An outline of the GREPLAY process is:
+A more generic (i.e., non-RhoTables4-dependent) method for arranging multiple plots on a page is to use GREPLAY. An outline of the GREPLAY process is:
 
 1. Create separate PNGs for each individual plot.
 1. Create separate GSLIDEs for each individual plot.
 1. Use GREPLAY to combine the GSLIDEs into a single graphic.
 
-This outline makes it sound not so bad. Do not be mislead. There is a lot of black magic and fiddly bits throughout the process, most of which is not included below. If you want to see all of the gory details, you can find them [here](https://github.com/RhoInc/sas-sgplot/blob/master/src/onebytwo_greplay.sas).
+This outline makes it sound like it's not so bad. Do not be mislead. There is a lot of black magic and fiddly bits throughout the process, most of which is not included below. If you want to see all of the gory details, you can find them [here](https://github.com/RhoInc/sas-sgplot/blob/master/src/onebytwo_greplay.sas).
 
 The first step in the GREPLAY method is to create separate PNGs for each individual plot.
 
