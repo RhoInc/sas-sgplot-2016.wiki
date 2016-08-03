@@ -112,7 +112,7 @@ run;
 
 ![rhotables4](https://github.com/RhoInc/sas-sgplot/blob/master/img/saving_output/rhotables4.png)
 
-Gotcha: In RhoTables3 we would pass a zero-record dataset to the macro. In RhoTables4 you must pass a one-record dataset to the macro. Ours is not to wonder why...
+Gotcha: In RhoTables3 we would pass a zero-record dataset to the macro. In RhoTables4 you must pass a one-record dataset to the macro. Don't worry about why this is the case; just be aware that there is a subtle difference.
 
 <a name="Scalable-Vector-Graphics"/>
 ## Scalable Vector Graphics
