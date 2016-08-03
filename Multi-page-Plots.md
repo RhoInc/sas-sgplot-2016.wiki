@@ -117,3 +117,5 @@ Our last step is to combine these parts into one item. This is a one-liner in RT
 ![multipage parts individual ](https://github.com/RhoInc/sas-sgplot/blob/master/img/multipage/parts_combined.png)
 
 Gotcha: It should be mentioned that the %rt4CombineParts macro call must occur in the same program in which the parts were created. Do not attempt to split up the creation of the parts and the combining of the parts into separate programs. 
+
+Documentation: Assuming you are connected to the Rho network, the RhoTables4 documentation can be found [here](http://sharepoint.vpn.rhoworld.com/kb/Pages/RhoTables4_User_Guide.docx). 
