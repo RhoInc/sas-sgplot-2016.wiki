@@ -114,6 +114,8 @@ run;
 
 Gotcha: In RhoTables3 we would pass a zero-record dataset to the macro. In RhoTables4 you must pass a one-record dataset to the macro. Don't worry about why this is the case; just be aware that there is a subtle difference.
 
+Documentation: Assuming you are connected to the Rho network, the RhoTables4 documentation can be found [here](http://sharepoint.vpn.rhoworld.com/kb/Pages/RhoTables4_User_Guide.docx).
+
 <a name="Scalable-Vector-Graphics"/>
 ## Scalable Vector Graphics
 
