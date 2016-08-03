@@ -106,7 +106,7 @@ run;
 
 Pretty straightforward, eh!?
 
-RhoTables4 also provides you with the ability to use the `LVL()` option to put multiple graphs on multiple rows. See the RhoTables4_User_Guide on BASESTAT for more details (towards the end of section 13.1.2).
+RhoTables4 also provides you with the ability to use the `LVL()` option to put multiple graphs on multiple rows. Assuming you are connected to the Rho network, the RhoTables4 documentation can be found [here](http://sharepoint.vpn.rhoworld.com/kb/Pages/RhoTables4_User_Guide.docx). The relevant content is towards the end of section 13.1.2.
 
 <a name="GREPLAY-Version"/>
 ## GREPLAY Version
