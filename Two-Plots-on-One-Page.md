@@ -117,38 +117,12 @@ A more generic method for arranging multiple plots on a page is to use GREPLAY. 
 1. Create separate GSLIDEs for each individual plot.
 1. Use GREPLAY to combine the GSLIDEs into a single graphic.
 
-This outline makes it sound not so bad. Do not be mislead. There is a lot of black magic and fiddly bits in what follows. Try not to get too wrapped up in the details. If you ever need to use the GREPLAY, you're probably going to need to ask one of the greybeards for help.
+This outline makes it sound not so bad. Do not be mislead. There is a lot of black magic and fiddly bits throughout the process, most of which is not included below. If you want to see all of the gory details, you can find them **HERE**.
 
 The first step in the GREPLAY method is to create separate PNGs for each individual plot.
 
 ```
-*---------- empty WORK.GSEG ----------;
-%macro delcat(cat);
-   %if %sysfunc(cexist(&cat)) %then %do; 
-      proc greplay nofs igout=&cat; 
-         delete _all_; 
-      run;quit; 
-   %end; 
-%mend delcat; 
-%delcat(work.gseg);
-
-*---------- setup ----------; 
-options 
-   nodate 
-   nonumber
-   orientation=landscape
-   ;
-goptions reset=all;
-ods _all_ close;
-ods listing 
-   gpath="&pgmdir" 
-   image_dpi=300
-   ;
-ods graphics /
-   reset=index 
-   height=4in
-   width=4in
-   ;
+<several lines of black magic>
 
 *---------- left plot ----------;
 ods graphics / imagename="greplay_&tbl._left";
@@ -172,19 +146,10 @@ Linear Scale <br>
 Log Scale <br>
 ![greplay right](https://github.com/RhoInc/sas-sgplot/blob/master/img/one_by_two/greplay_right.png)
 
-The *left plot* and *right plot* portions of the above code are pretty straightforward. The potentially confusing stuff is what comes before in the *empty WORK.GSEG* and *setup* sections of the code. To explain it all would require a deep dive into the world of classic SAS/Graph, something that is well beyond the current scope.
-
 Next we create GSLIDE output for each individual plot. Note that this output is not saved in a PNG or RTF or any other external file type. The GSLIDE output is created as a catalog entry within SAS. There are ways to get at it and look at it, but we don't really care about that. It is enough for us to simply create the GSLIDE output in the catalog and know that it's there. Embrace the mystery!
 
 ```
-ods listing;
-goptions
-   reset=all
-   device=png300
-   nodisplay
-   xmax=4in
-   ymax=4in
-   ;
+<some fiddly bits>
 
 goptions iback="&pgmdir/greplay_&tbl._left.png" imagestyle=fit;
 proc gslide;
@@ -195,48 +160,22 @@ proc gslide;
 run;quit;
 ```
 
-As our penultimate step, we will create a template called `onebytwo`. The point of this template is to "receive" the GSLIDE outputs that we created above. The syntax is a wee bit confusing (e.g., ULX = X coordinate of the Upper Left corner). Try not to think too much about it or it will give you an ice cream headache. 
+As our penultimate step, we will create a template called `onebytwo`. The point of this template is to "receive" the two GSLIDE outputs that we created above. The syntax is so darned confusing (e.g., ULX = X coordinate of the Upper Left corner) that I'm not even going to show it to you. 
 
 ```
-proc greplay 
-      nofs 
-      tc=work.tempcat
-      ;
-   tdef onebytwo
-      1/ ulx=0    uly=100
-         urx=50   ury=100
-         llx=0    lly=0
-         lrx=50   lry=0
-         color=white
-      2/ ulx=50   uly=100
-         urx=100  ury=100
-         llx=50   lly=0
-         lrx=100  lry=0
-         color=white
-         ;
-run;quit;
+<template creation>
 ```
 
 Having created the template, we now "replay" the two GSLIDE outputs into the two rectangles created by the template.
 
 ```
-goptions 
-   display
-   xmax=8in
-   ymax=4in
-   noborder
-   ;
+<more fiddly bits>
 
 ods results off;
 ods listing close;
 ods rtf file="&pgmdir/greplay_&tbl._pre.rtf";
 
-proc greplay
-      igout=work.gseg
-      nofs
-      tc=work.tempcat
-      template=onebytwo
-      ;
+proc greplay <hidden options>;
    treplay 
       1:gslide 
       2:gslide1
