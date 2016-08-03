@@ -117,6 +117,8 @@ A more generic method for arranging multiple plots on a page is to use GREPLAY. 
 1. Create separate GSLIDEs for each individual plot.
 1. Use GREPLAY to combine the GSLIDEs into a single graphic.
 
+This outline makes it sound not so bad. Do not be mislead. There is a lot of black magic and fiddly bits in what follows. Try not to get too wrapped up in the details. If you ever need to use the GREPLAY, you're probably going to need to ask one of the greybeards for help.
+
 The first step in the GREPLAY method is to create separate PNGs for each individual plot.
 
 ```
