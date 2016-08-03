@@ -193,7 +193,29 @@ proc gslide;
 run;quit;
 ```
 
-Next we combine the GSLIDE outputs into a single graphic using GREPLAY. We will be using the SAS-supplied template H2 (H=horizontal). This template splits the available space evenly left-to-right. Other common SAS-supplied templates are V2 (two plots top-to-bottom) and L2R2 (a two-by-two grid). There are ways to create custom templates, but this is beyond the current scope.
+As our penultimate step, we will create a template called `onebytwo`. The point of this template is to "receive" the GSLIDE outputs that we created above. The syntax is a wee bit confusing (e.g., ULX = X coordinate of the Upper Left corner). Try not to think too much about it or it will give you an ice cream headache. 
+
+```
+proc greplay 
+      nofs 
+      tc=work.tempcat
+      ;
+   tdef onebytwo
+      1/ ulx=0    uly=100
+         urx=50   ury=100
+         llx=0    lly=0
+         lrx=50   lry=0
+         color=white
+      2/ ulx=50   uly=100
+         urx=100  ury=100
+         llx=50   lly=0
+         lrx=100  lry=0
+         color=white
+         ;
+run;quit;
+```
+
+Having created the template, we now "replay" the two GSLIDE outputs into the two rectangles created by the template.
 
 ```
 goptions 
@@ -210,10 +232,13 @@ ods rtf file="&pgmdir/greplay_&tbl._pre.rtf";
 proc greplay
       igout=work.gseg
       nofs
-      tc=sashelp.templt
-      template=H2
+      tc=work.tempcat
+      template=onebytwo
       ;
-   treplay 1:gslide 2:gslide1;
+   treplay 
+      1:gslide 
+      2:gslide1
+      ;
 run;quit;
 
 ods rtf close;
