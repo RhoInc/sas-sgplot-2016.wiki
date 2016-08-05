@@ -82,6 +82,7 @@ ods graphics /
    noborder 
    height=6in 
    width=6in
+   outputfmt=png
    ;
 
 ods rtf file="&PgmDir\curve_only.rtf";
