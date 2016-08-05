@@ -42,7 +42,7 @@ options
    orientation=landscape
    ;
 ods graphics /
-   imagefmt=png
+   outputfmt=png
    height=4in
    width=4in
    noborder
@@ -292,7 +292,7 @@ options
    orientation=landscape
    ;
 ods graphics /
-   imagefmt=png
+   outputfmt=png
    height=4in
    width=8in
    noborder
