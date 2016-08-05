@@ -51,7 +51,7 @@ options
    orientation=landscape
    ;
 ods graphics /
-   imagefmt=png
+   outputfmt=png
    height=4in
    width=8in
    noborder
@@ -79,8 +79,8 @@ ods results on;
 
 Much of the above is self-explanatory (e.g., `noborder`). The items that could stand additional explanation are:
 
-- `imagefmt=png`
-  - The default image format varies by SAS version. Use this to get a consistent look across versions.
+- `outputfmt=png`
+  - The default output format varies by SAS version. Use this to get a consistent look across versions.
 - `ods listing close;`
   - This prevents the creation of extraneous files in your directory. 
 - `ods results off;` 
@@ -124,7 +124,7 @@ Scalable Vector Graphics (SVG) is an image format that allows you to zoom in/out
 ```
 *---------- cosmetics ----------;
 ods graphics / 
-   imagefmt=pdf
+   outputfmt=pdf
    height=4in
    width=8in
    noborder
