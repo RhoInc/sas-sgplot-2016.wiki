@@ -84,6 +84,7 @@ ods graphics /
    noborder 
    height=6in 
    width=6in
+   outputfmt=png
    ;
 
 ods rtf file="&PgmDir\means_only.rtf";
