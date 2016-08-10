@@ -36,11 +36,11 @@ We begin by producing a forest plot with nothing but hazard ratio estimates and 
 The estimates appear courtesy of a `scatter` statement and the CIs by way of `highlow`.
 
 ```
-data stats20;
-   set derive.stats10;
+data stats10;
+   set derive.stats00;
 run;
 
-proc sgplot data=stats20 noautolegend;
+proc sgplot data=stats10 noautolegend;
    *--- estimates and CIs ---;
    scatter y=record x=mean / 
       markerattrs=(symbol=squarefilled)
@@ -65,7 +65,7 @@ Next we add the row labels for each estimate.
 This is accomplished using `yaxistable`. We also throw a couple of options at the `yaxis` statement to help with the cosmetics.
 
 ```
-proc sgplot data=stats20 noautolegend;
+proc sgplot data=stats10 noautolegend;
    *--- estimates and CIs ---;
    scatter y=record x=mean / 
       markerattrs=(symbol=squarefilled)
@@ -105,15 +105,15 @@ text 2 black 5 normal
 ;
 run;
 
-data stats25;
-   set stats20;
+data stats20;
+   set stats10;
    if level=1 then 
       indentWt = 0;
    else
       indentWt = 1;
 run;
 
-proc sgplot data=stats25 dattrmap=attrmap noautolegend;
+proc sgplot data=stats20 dattrmap=attrmap noautolegend;
    scatter ...
    highlow ...
    *--- adding yaxis table at left ---;
@@ -142,7 +142,7 @@ We want the banding to cover both the row labels as well as the corresponding es
 
 ```
 data stats30;
-   set stats25;
+   set stats20;
    retain levelcount 0;
    if level = 1 then levelcount + 1;
    if mod(levelcount,2) = 0 then
