@@ -6,7 +6,7 @@
 1. <a href="#Add-Row-Labels">Add Row Labels</a>
 1. <a href="#Format-Row-Labels">Format Row Labels</a>
 1. <a href="#Add-Banding">Add Banding</a>
-1. <a href="#Add-Stats">Add Stats</a>
+1. <a href="#Add-Statistics">Add Statistics</a>
 1. <a href="#Axis-Modifications">Axis Modifications</a>
 1. <a href="#Style-Modifications">Style Modifications</a>
 
@@ -114,7 +114,6 @@ data stats25;
 run;
 
 proc sgplot data=stats25 dattrmap=attrmap noautolegend;
-   *--- squares and CIs ---;
    scatter ...
    highlow ...
    *--- adding yaxis table at left ---;
@@ -135,30 +134,187 @@ run;
 <a name="Add-Banding"/>
 ## Add Banding
 
-![subgroup forest ](https://github.com/RhoInc/sas-sgplot/blob/master/img/subgroup_forest/.png)
+In this step we add banding to every other group. 
 
-<a name=""/>
-## 
+![subgroup forest ](https://github.com/RhoInc/sas-sgplot/blob/master/img/subgroup_forest/add_banding.png)
 
-![subgroup forest ](https://github.com/RhoInc/sas-sgplot/blob/master/img/subgroup_forest/.png)
+We want the banding to cover both the row labels as well as the corresponding estimates and CIs. Unfortunately we have to add the banding separately for each piece. To get the banding for the estimates and CIs we add a new variable `band` to our dataset and create a `refline` to go with it. To get the banding for the row labels we use the `yaxis` option `colorbands`.
 
-<a name=""/>
-## 
+```
+data stats30;
+   set stats25;
+   retain levelcount 0;
+   if level = 1 then levelcount + 1;
+   if mod(levelcount,2) = 0 then
+      band = record;
+run;
 
-![subgroup forest ](https://github.com/RhoInc/sas-sgplot/blob/master/img/subgroup_forest/.png)
+proc sgplot data=stats30 dattrmap=attrmap noautolegend;
+   *--- banding and reference line ---;
+   refline band / 
+      lineattrs=(thickness=26 color=cxf0f0f7)
+      ;
+   scatter ...
+   highlow ...
+   yaxistable subgroup / ...
+   *--- primary axes ---;
+   yaxis
+      reverse
+      display=none
+      offsetmin=0
+      colorbands=odd
+      colorbandsattrs=(transparency=1) 
+      ;
+run;
+```
 
-<a name=""/>
-## 
+![subgroup forest ](https://github.com/RhoInc/sas-sgplot/blob/master/img/subgroup_forest/add_banding.png)
 
-![subgroup forest ](https://github.com/RhoInc/sas-sgplot/blob/master/img/subgroup_forest/.png)
+<a name="Add-Statistics"/>
+## Add Statistics
 
-<a name=""/>
-## 
+In this step we add lots of statistics to the output.
 
-![subgroup forest ](https://github.com/RhoInc/sas-sgplot/blob/master/img/subgroup_forest/.png)
+![subgroup forest ](https://github.com/RhoInc/sas-sgplot/blob/master/img/subgroup_forest/add_statistics.png)
 
-<a name=""/>
-## 
+First we format the statistics so that dots are suppressed for missing values.
 
-![subgroup forest ](https://github.com/RhoInc/sas-sgplot/blob/master/img/subgroup_forest/.png)
+```
+proc format;
+   value notdot
+      . = ' '
+      other = [best.]
+      ;
+run;
+
+data stats40;
+   set stats30;
+   format pcigroup group pvalue notdot.;
+run;
+```
+
+Then it's just a matter of a couple of additional `yaxistable` statements.
+
+```
+proc sgplot data=stats40 dattrmap=attrmap noautolegend;
+   refline ...
+   scatter ...
+   highlow ...
+   yaxistable subgroup / ...
+   *--- a second yaxis table at left ---;
+   yaxistable countpct /
+      location=inside
+      position=left
+      ;
+   *--- adding yaxis table at right ---;
+   yaxistable pcigroup group pvalue /
+      location=inside
+      position=right
+      ;
+   yaxis ...
+run;
+```
+
+![subgroup forest ](https://github.com/RhoInc/sas-sgplot/blob/master/img/subgroup_forest/add_statistics.png)
+
+<a name="Axis-Modifications"/>
+## Axis Modifications
+
+Now we go to work on the axis. 
+
+![subgroup forest ](https://github.com/RhoInc/sas-sgplot/blob/master/img/subgroup_forest/axis_modifications.png)
+
+In 9.4m3 you are allowed to use unicode in formats. The unicode characters below are arrows.
+
+```
+proc format;
+   value $txt
+     "T" = "Therapy Better (*ESC*){Unicode '2192'x}"  /* 9.4m3 */
+     "P" = "(*ESC*){Unicode '2190'x} PCI Better"      /* 9.4m3 */
+      ;                             
+run;
+```
+
+We then manually specify the coordinates at which we want the above unicode formats to appear. You could go nuts and write some macro code to automatically calculate the data range and position the text dynamically, but that seems like too much bother for an introductory example. 
+
+```
+data hazratinterp;
+   input x1 record text $;
+   format text $txt.;
+   datalines;
+0.7 17 P
+1.4 17 T
+;
+run;
+
+data stats50;
+   set stats40 hazratinterp (in=b);
+run;
+```
+
+And now we modify the plot code. 
+* We add `nocycleattrs`, `nowall` to the plot statement. 
+* We add a `styleattrs` statement to limit where axis lines are drawn. 
+* The `refline` statement draws a vertical reference line (shocking I know).
+* The `xaxis` statement cleans up the axis.
+* The `text` statement draws our descriptive text.
+* And to get the text "Hazard Ratio" to appear at top we have to add a dummy `scatter` statement so that we can gain access to the `x2axis` statement.
+
+```
+proc sgplot data=stats50 
+      dattrmap=attrmap 
+      noautolegend 
+      nocycleattrs
+      nowall
+      ;
+   *--- remove box around plot ---;
+   styleattrs 
+      axisextent=data
+      ;
+   refline ...
+   *--- add reference line ---;
+   refline 1 /
+      axis=x
+      ;
+   scatter ...
+   highlow ...
+   yaxistable ...
+   yaxistable ...
+   yaxistable ...
+   yaxis ...
+   *--- cleaner axis ---;
+   xaxis 
+      display=(nolabel) 
+      ;
+   *--- text above xaxis ---;
+   text x=x1 y=record text=text / 
+      position=bottom 
+      contributeoffsets=none 
+      strip
+      ;
+   *--- text above x2axis ---;
+   scatter y=record x=mean / 
+      markerattrs=(size=0) 
+      x2axis
+      ;
+   x2axis 
+      label='Hazard Ratio' 
+      display=(noline noticks novalues) 
+      ;
+run;
+```
+
+![subgroup forest ](https://github.com/RhoInc/sas-sgplot/blob/master/img/subgroup_forest/axis_modifications.png)
+
+<a name="Style-Modifications"/>
+## Style Modifications
+
+text
+
+![subgroup forest ](https://github.com/RhoInc/sas-sgplot/blob/master/img/subgroup_forest/style_modifications.png)
+
+```
+```
+
+![subgroup forest ](https://github.com/RhoInc/sas-sgplot/blob/master/img/subgroup_forest/style_modifications.png)
 
