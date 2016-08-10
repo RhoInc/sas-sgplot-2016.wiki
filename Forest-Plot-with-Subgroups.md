@@ -312,11 +312,23 @@ run;
 <a name="Style-Modifications"/>
 ## Style Modifications
 
-text
+Finally, we change the font to Courier New.
 
 ![subgroup forest ](https://github.com/RhoInc/sas-sgplot/blob/master/img/subgroup_forest/style_modifications.png)
 
+It's our old friend PROC TEMPLATE. In addition to changing the font family, we also make the value and label text slightly smaller than the default values. It just looks better that way.
+ 
 ```
+proc template;
+   define style styles.forest;
+      parent=styles.rtf;
+      class GraphFonts /
+         "GraphDataFont"  = ("Courier New",7pt)
+         "GraphValueFont" = ("Courier New",8pt)
+         "GraphLabelFont" = ("Courier New",8pt)
+         ;
+   end;
+run;
 ```
 
 ![subgroup forest ](https://github.com/RhoInc/sas-sgplot/blob/master/img/subgroup_forest/style_modifications.png)
