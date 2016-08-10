@@ -97,6 +97,7 @@ Next, we make the row labels look a bit nicer.
 First we will make the group labels bold using a discrete attribute map (`dattrmap` and `textgroup` and `textgroupid`). Second we will indent the groups (`indentweight`).
 
 ```
+*--- create discrete attribute map dataset ---;
 data attrmap;
    input id $ value textcolor $ textsize textweight $;
    datalines;
@@ -105,6 +106,7 @@ text 2 black 5 normal
 ;
 run;
 
+*--- flag records for indention ---;
 data stats20;
    set stats10;
    if level=1 then 
@@ -141,6 +143,7 @@ In this step we add banding to every other group.
 We want the banding to cover both the row labels as well as the corresponding estimates and CIs. Unfortunately we have to add the banding separately for each piece. To get the banding for the estimates and CIs we add a new variable `band` to our dataset and create a `refline` to go with it. To get the banding for the row labels we use the `yaxis` option `colorbands`.
 
 ```
+*--- flag records for banding ---;
 data stats30;
    set stats20;
    retain levelcount 0;
