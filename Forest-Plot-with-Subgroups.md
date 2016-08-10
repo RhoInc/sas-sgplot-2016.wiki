@@ -10,7 +10,9 @@
 1. <a href="#Axis-Modifications">Axis Modifications</a>
 1. <a href="#Style-Modifications">Style Modifications</a>
 
-The Forest Plot with Subgroups will be developed in several steps. A succinct version of the code is available [here](https://github.com/RhoInc/sas-sgplot/blob/master/src/subgroup_forest.sas). 
+The Forest Plot with Subgroups will be developed in several steps. 
+* A succinct version of the code is available [here](https://github.com/RhoInc/sas-sgplot/blob/master/src/subgroup_forest.sas). 
+* The inspiration for this page comes from the SAS blog [Graphically Speaking](http://blogs.sas.com/content/graphicallyspeaking/2016/05/30/ctspedia-clinical-graphs-subgrouped-forest-plot/).
 
 <a name="The-Goal"/>
 ## The Goal
