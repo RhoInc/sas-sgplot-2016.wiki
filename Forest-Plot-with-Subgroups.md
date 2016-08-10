@@ -33,7 +33,7 @@ We begin by producing a forest plot with nothing but hazard ratio estimates and 
 
 ![subgroup forest ](https://github.com/RhoInc/sas-sgplot/blob/master/img/subgroup_forest/forest_only.png)
 
-The estimates appear courtesy of a `scatter` statement and the CIs by way of `highlow`.
+The estimates appear courtesy of a `scatter` statement and the CIs by way of `highlow`. We use the `reverse` option so that Overall shows up at the top.
 
 ```
 data stats10;
