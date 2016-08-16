@@ -1,0 +1,41 @@
+## High-value Plot Statements
+
+![scatter](https://github.com/RhoInc/sas-sgplot/blob/master/img/made_easy/scatter.png)
+SCATTER X=variable Y=variable / GROUP=variable;
+
+![series](https://github.com/RhoInc/sas-sgplot/blob/master/img/made_easy/series.png)
+SERIES X=variable Y=variable / GROUP=variable;
+
+![step](https://github.com/RhoInc/sas-sgplot/blob/master/img/made_easy/step.png)
+STEP X=variable Y=variable / GROUP=variable;
+
+## High-value Plot Options
+
+![markerattrs](https://github.com/RhoInc/sas-sgplot/blob/master/img/made_easy/markerattrs.png)
+MARKERATTRS=(COLOR=*color* SYMBOL=*symbol* SIZE=*size*)
+
+![lineattrs](https://github.com/RhoInc/sas-sgplot/blob/master/img/made_easy/lineattrs.png)
+LINEATTRS=(COLOR=*color* PATTERN=*pattern* THICKNESS=*thickness*)
+
+![modstyle](https://github.com/RhoInc/sas-sgplot/blob/master/img/made_easy/modstyle.png)
+GROUP=*variable*
+
+%modstyle(markers=*list of shapes*, linestyles=*list of patterns*, colors=*list of colors", *etc.*);
+
+## High-value Other Statements
+
+![axes](https://github.com/RhoInc/sas-sgplot/blob/master/img/made_easy/axes.png)
+YAXIS LABEL="text" VALUE=(*values*) TYPE=*type*;
+
+Similar syntax for XAXIS statement.
+
+![refline](https://github.com/RhoInc/sas-sgplot/blob/master/img/made_easy/refline.png)
+REFLINE *variable*|*value* / AXIS=X|Y;
+
+Legend Modifications
+
+- Title
+
+![keylegend](https://github.com/RhoInc/sas-sgplot/blob/master/img/made_easy/keylegend.png)
+
+Credit: the above image were copied with permission from the excellent SGF 2015 paper [Graphing Made Easy with SGPLOT and SGPANEL Procedures](http://support.sas.com/resources/papers/proceedings15/2441-2015.pdf).
