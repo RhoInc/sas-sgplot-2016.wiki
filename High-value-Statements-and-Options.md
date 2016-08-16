@@ -7,7 +7,7 @@
 1. <a href="#RhoTables4">RhoTables4</a>
 1. <a href="#Scalable-Vector-Graphics">Scalable Vector Graphics</a>
 
-<a name='#High-value-Plot-Statements'/>
+<a name="#High-value-Plot-Statements"/>
 ## High-value Plot Statements
 
 ![scatter](https://github.com/RhoInc/sas-sgplot/blob/master/img/made_easy/scatter.png)
