@@ -6,7 +6,7 @@
 1. <a href="#High-value-Plot-Options">High-value Plot Options</a>
 1. <a href="#High-value-Other-Statements">High-value Other Statements</a>
 
-<a name="#High-value-Plot-Statements"/>
+<a name="High-value-Plot-Statements"/>
 ## High-value Plot Statements
 
 ![scatter](https://github.com/RhoInc/sas-sgplot/blob/master/img/made_easy/scatter.png)
@@ -18,7 +18,7 @@ SERIES X=*variable* Y=*variable* / GROUP=*variable*;
 ![step](https://github.com/RhoInc/sas-sgplot/blob/master/img/made_easy/step.png)
 STEP X=*variable* Y=*variable* / GROUP=*variable*;
 
-<a name="#High-value-Plot-Options"/>
+<a name="High-value-Plot-Options"/>
 ## High-value Plot Options
 
 ![markerattrs](https://github.com/RhoInc/sas-sgplot/blob/master/img/made_easy/markerattrs.png)
@@ -32,7 +32,7 @@ GROUP=*variable*
 
 %modstyle(markers=*list of shapes*, linestyles=*list of patterns*, colors=*list of colors", *etc.*);
 
-<a name="#High-value-Other-Statements"/>
+<a name="High-value-Other-Statements"/>
 ## High-value Other Statements
 
 ![axes](https://github.com/RhoInc/sas-sgplot/blob/master/img/made_easy/axes.png)
