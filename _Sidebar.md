@@ -9,6 +9,7 @@ Examples
 
 Etcetera
 
+* [High-value Statements and Options](https://github.com/RhoInc/sas-sgplot/wiki/High-value-Statements-and-Options)
 * [Saving Output](https://github.com/RhoInc/sas-sgplot/wiki/Saving-Output)
 * [Two Plots on One Page](https://github.com/RhoInc/sas-sgplot/wiki/Two-Plots-on-One-Page)
 * [Multi-page Plots](https://github.com/RhoInc/sas-sgplot/wiki/Multi-page-Plots)
