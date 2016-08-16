@@ -415,4 +415,4 @@ ods rtf close;
 
 And that's all there is to it. 
 
-Next page: [Grouped Bar Chart](https://github.com/RhoInc/sas-sgplot/wiki/Grouped%20Bar%20Chart)
+Next page: [Paneled Box Plot](https://github.com/RhoInc/sas-sgplot/wiki/Paneled%20Box%20Plot)
