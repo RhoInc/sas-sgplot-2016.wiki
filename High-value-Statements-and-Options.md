@@ -1,10 +1,10 @@
-**Credit**: the below image were copied with permission from the excellent SGF 2015 paper [Graphing Made Easy with SGPLOT and SGPANEL Procedures](http://support.sas.com/resources/papers/proceedings15/2441-2015.pdf).
-
 ## Contents
 
 1. <a href="#High-value-Plot-Statements">High-value Plot Statements</a>
 1. <a href="#High-value-Plot-Options">High-value Plot Options</a>
 1. <a href="#High-value-Other-Statements">High-value Other Statements</a>
+
+**Credit**: the below image were copied with permission from the excellent SGF 2015 paper [Graphing Made Easy with SGPLOT and SGPANEL Procedures](http://support.sas.com/resources/papers/proceedings15/2441-2015.pdf).
 
 <a name="High-value-Plot-Statements"/>
 ## High-value Plot Statements
