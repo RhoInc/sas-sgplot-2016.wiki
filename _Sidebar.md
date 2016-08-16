@@ -6,7 +6,7 @@ Examples
 
 * [Means over Time](https://github.com/RhoInc/sas-sgplot/wiki/Means-over-Time)
 * [Kaplan-Meier](https://github.com/RhoInc/sas-sgplot/wiki/Kaplan-Meier)
-* [Grouped Bar Chart](https://github.com/RhoInc/sas-sgplot/wiki/Grouped-Bar-Chart)
+* [Paneled Box Plot](https://github.com/RhoInc/sas-sgplot/wiki/Paneled-Box-Plot)
 * [Forest Plot with Subgroups](https://github.com/RhoInc/sas-sgplot/wiki/Forest-Plot-with-Subgroups)
 
 Etcetera
