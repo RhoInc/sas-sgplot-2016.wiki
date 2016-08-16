@@ -1,3 +1,5 @@
+**Credit**: the below image were copied with permission from the excellent SGF 2015 paper [Graphing Made Easy with SGPLOT and SGPANEL Procedures](http://support.sas.com/resources/papers/proceedings15/2441-2015.pdf).
+
 ## High-value Plot Statements
 
 ![scatter](https://github.com/RhoInc/sas-sgplot/blob/master/img/made_easy/scatter.png)
@@ -33,4 +35,4 @@ REFLINE *variable*|*value* / AXIS=X|Y;
 ![keylegend](https://github.com/RhoInc/sas-sgplot/blob/master/img/made_easy/keylegend.png)
 KEYLEGEND / NOBORDER TITLE="text" LOCATION=inside|outside POSITION=bottom|bottomleft|...|topright;
 
-Credit: the above image were copied with permission from the excellent SGF 2015 paper [Graphing Made Easy with SGPLOT and SGPANEL Procedures](http://support.sas.com/resources/papers/proceedings15/2441-2015.pdf).
+**Credit**: the above image were copied with permission from the excellent SGF 2015 paper [Graphing Made Easy with SGPLOT and SGPANEL Procedures](http://support.sas.com/resources/papers/proceedings15/2441-2015.pdf).
