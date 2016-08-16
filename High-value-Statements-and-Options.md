@@ -4,6 +4,8 @@
 1. <a href="#High-value-Plot-Options">High-value Plot Options</a>
 1. <a href="#High-value-Other-Statements">High-value Other Statements</a>
 
+There are over 30 different plot statements in SGPLOT, each with as many as 40 different options per plot type. Not to mention the non-plot statements and their options. The volume of information can be overwhelming. This page attempts to identify the high-value statements and options. Familiarize yourself with this content first, and once you've got your head wrapped around this, then you can start poking around in the [online documentation](http://support.sas.com/documentation/cdl/en/grstatproc/67909/HTML/default/viewer.htm#n0yjdd910dh59zn1toodgupaj4v9.htm). 
+
 **Credit**: the below image were copied with permission from the excellent SGF 2015 paper [Graphing Made Easy with SGPLOT and SGPANEL Procedures](http://support.sas.com/resources/papers/proceedings15/2441-2015.pdf).
 
 <a name="High-value-Plot-Statements"/>
