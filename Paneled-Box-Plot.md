@@ -107,7 +107,7 @@ Notice that we used the option `category` instead of `group`. Had we used `group
 <a name="Add-Panels"/>
 ## Add Panels
 
-The astute observer will have noticed that the above code did not produce a paneled plot. In this step we switch from SGPLOT to SGPANEL.
+The astute observer will have noticed that the above code did not produce a paneled plot. In this step we switch from SGPLOT to SGPANEL. The `vbox` statement remains unaltered. We add the aptly-named `panelby` statement so that SGPANEL will know how to panel the data.
 
 ```
 proc sgpanel data=pbp00;
