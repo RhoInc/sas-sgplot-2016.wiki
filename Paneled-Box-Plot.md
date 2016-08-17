@@ -56,7 +56,7 @@ In this step, we learn how to produce a "vbox only" plot.
 
 ![paneled box plot vbox only](https://github.com/RhoInc/sas-sgplot/blob/master/img/paneled_box_plot/vbox_only.png)
 
-In order to create a vbox (vertical box) plot, we first subset and sort our data. We sort it by `avisitn` to order the panels. We sort by `trtpn` to order the treatments within each visit.
+In order to create a vbox (vertical box) plot, we first subset and sort our data. We sort it by `avisitn` to order the panels. We sort by `trtpn` to order the treatments within each panel.
 
 ```
 proc sort data=derive.adlb out=pbp00;
