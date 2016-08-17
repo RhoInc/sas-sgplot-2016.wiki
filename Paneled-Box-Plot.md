@@ -14,7 +14,7 @@ The Paneled Box Plot will be developed in several steps. A succinct version of t
 <a name="The-Goal"/>
 ## The Goal
 
-On this page, we walk through the process of creating a paneled box plot, paneled by visit, with treatment comparisons within each panel. 
+On this page, we walk through the process of creating a paneled box plot, paneled by visit, with treatment comparisons within each visit. 
 
 ![paneled box plot the goal](https://github.com/RhoInc/sas-sgplot/blob/master/img/paneled_box_plot/the_goal.png)
 
