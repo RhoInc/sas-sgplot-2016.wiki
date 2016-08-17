@@ -1,4 +1,4 @@
-**Under construction...**
+## Contents
 
 1. <a href="#The-Goal">The Goal</a>
 1. <a href="#Dummy-Data">Dummy Data</a>
