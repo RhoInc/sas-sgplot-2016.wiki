@@ -23,14 +23,20 @@ STEP X=*variable* Y=*variable* / GROUP=*variable*;
 <a name="High-value-Plot-Options"/>
 ## High-value Plot Options
 
+To modify marker and line attributes for non-grouped data, use these options:
+
 ![markerattrs](https://github.com/RhoInc/sas-sgplot/blob/master/img/made_easy/markerattrs.png)
 MARKERATTRS=(COLOR=*color* SYMBOL=*symbol* SIZE=*size*)
 
 ![lineattrs](https://github.com/RhoInc/sas-sgplot/blob/master/img/made_easy/lineattrs.png)
 LINEATTRS=(COLOR=*color* PATTERN=*pattern* THICKNESS=*thickness*)
 
+On the other hand, if you wish to group your data:
+
 ![modstyle](https://github.com/RhoInc/sas-sgplot/blob/master/img/made_easy/modstyle.png)
 GROUP=*variable*
+
+Then use the `%modstyle` macro to change your marker and line attributes. 
 
 %modstyle(markers=*list of shapes*, linestyles=*list of patterns*, colors=*list of colors", *etc.*);
 
