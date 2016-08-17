@@ -102,6 +102,8 @@ run;
 
 ![paneled box plot vbox only](https://github.com/RhoInc/sas-sgplot/blob/master/img/paneled_box_plot/vbox_only.png)
 
+Notice that we used the option `category` instead of `group`. Had we used `group` we would have end up with a legend, which would require the use of colors (or worse, patterns) to differentiate the groups. Instead, we used `category` so that the `trtpn` values will be displayed on the xaxis.
+
 <a name="Add-Panels"/>
 ## Add Panels
 
