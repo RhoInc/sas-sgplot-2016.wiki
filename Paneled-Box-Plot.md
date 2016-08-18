@@ -14,7 +14,7 @@ The Paneled Box Plot will be developed in several steps. A succinct version of t
 <a name="The-Goal"/>
 ## The Goal
 
-On this page, we walk through the process of creating a paneled box plot, paneled by visit, with treatment comparisons within each visit. 
+On this page, we will walk through the process of creating a paneled box plot, paneled by visit, with treatment comparisons within each visit. 
 
 ![paneled box plot the goal](https://github.com/RhoInc/sas-sgplot/blob/master/img/paneled_box_plot/the_goal.png)
 
@@ -52,7 +52,7 @@ run;
 <a name="Vbox-Only"/>
 ## Vbox Only
 
-In this step, we learn how to produce a "vbox only" plot.
+In this step, we will learn how to produce a "vbox only" plot.
 
 ![paneled box plot vbox only](https://github.com/RhoInc/sas-sgplot/blob/master/img/paneled_box_plot/vbox_only.png)
 
@@ -107,7 +107,7 @@ Notice that we used the option `category` instead of `group`. Had we used `group
 <a name="Add-Panels"/>
 ## Add Panels
 
-The astute observer will have noticed that the above code did not produce a paneled plot. In this step we switch from SGPLOT to SGPANEL. The `vbox` statement remains unaltered. We add the aptly-named `panelby` statement so that SGPANEL will know how to panel the data.
+An astute observer will have noticed that the above code did not produce a paneled plot. In this step, we switch from SGPLOT to SGPANEL. The `vbox` statement remains unaltered. We add the aptly-named `panelby` statement so that SGPANEL will know how to panel the data.
 
 ```
 proc sgpanel data=pbp00;
