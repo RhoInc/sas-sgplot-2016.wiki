@@ -146,4 +146,4 @@ run;
 
 Not that you often have occasion to combine these two plot types, but it's an example.
 
-Next page: [Means over Time](https://github.com/RhoInc/sas-sgplot/wiki/Means%20over%20Time)
+Next page: [High-value Statements and Options](https://github.com/RhoInc/sas-sgplot/wiki/High-value-Statements-and-Options)
