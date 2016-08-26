@@ -85,11 +85,15 @@ ods graphics /
    outputfmt=png
    ;
 
+ods results off;
+ods listing close;
 ods rtf file="&PgmDir\curve_only.rtf";
 
    <<sgplot portion>>
 
 ods rtf close;
+ods listing;
+ods results on;
 ```
 
 The `<<sgplot portion>>` contains a `step` statement along with the `group=` option.
