@@ -81,11 +81,15 @@ ods graphics /
    outputfmt=png
    ;
 
+ods results off;
+ods listing close;
 ods rtf file="&PgmDir\vbox_only.rtf";
 
    <<sgplot portion>>
 
 ods rtf close;
+ods listing;
+ods results on;
 ```
 
 The `<<sgplot portion>>` contains a `vbox` statement along with a couple of basic options.
