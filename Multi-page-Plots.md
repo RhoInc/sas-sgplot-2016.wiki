@@ -117,6 +117,6 @@ Our last step is to combine these parts into one item. First we create one colum
 %wrapatcol();
 ```
 
-![multipage plot](https://github.com/RhoInc/sas-sgplot/blob/master/img/multipage/parts_combined.png)
+![multipage plot](https://github.com/RhoInc/sas-sgplot/blob/master/img/multipage/pages_combined.png)
 
 Documentation: Assuming you are connected to the Rho network, the RhoTables4 documentation can be found [here](http://sharepoint.vpn.rhoworld.com/kb/Pages/RhoTables4_User_Guide.docx). 
