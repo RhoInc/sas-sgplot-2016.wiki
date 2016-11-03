@@ -14,7 +14,7 @@ We begin by defining some macro variables and creating a dataset, just to keep t
 
 ```
 %let pgmdir = H:\D2G\OutputCapture;
-%let tbl = FIG_TAA;
+%let tbl = FIG_TAW;
 
 proc sort data=sashelp.cars out=cars;
    by cylinders;
@@ -42,7 +42,7 @@ The macro variable `origin_n` tells us how many `origin` values there were. The 
 <a name="Produce-Individual-Pages"/>
 ## Produce Individual Pages
 
-Next we us a macro loop to cycle over the origins. Within the macro loop we first create a plain RTF file. We then use RT4 to create an item part.
+Next we use a macro loop to cycle over the origins. Within the macro loop we first create one plain RTF file per page. 
 
 ```
 ods graphics / reset=all;
@@ -85,14 +85,14 @@ ods graphics /
 %pages();
 ```
 
-This macro loop will yield three separate RT4 outputs: FIG_TAC_Part1_pre.rtf, FIG_TAC_Part2_pre.rtf, and FIG_TAC_Part3_pre.rtf.
+This macro loop will yield three separate RT4 outputs: FIG_TAW_Part1_pre.rtf, FIG_TAW_Part2_pre.rtf, and FIG_TAW_Part3_pre.rtf.
 
-![multipage pages individually](https://github.com/RhoInc/sas-sgplot/blob/master/img/multipage/parts_individual.png)
+![multipage pages individually](https://github.com/RhoInc/sas-sgplot/blob/master/img/multipage/pages_individual.png)
 
 <a name="Combine-Pages"/>
 ## Combine Pages
 
-Our last step is to combine these parts into one item. This is a one-liner in RT4.
+Our last step is to combine these parts into one item. First we create one column definition per page. Then we use use the `WrapAtCol=` option. Note that the macro loop for `WrapAtCol=` starts at **2**.
 
 ```
 %macro wrapatcol();
@@ -102,7 +102,7 @@ Our last step is to combine these parts into one item. This is a one-liner in RT
    run;
 
    %do i = 1 %to &origin_n;
-      %let Def1 = COL|1|C|%rt4pic(&pgmdir\&tbl._Part&i._pre.rtf)|wid(135);
+      %let Def1 = COL|1|C|%rt4pic(&pgmdir\&tbl._Page&i._pre.rtf)|wid(135);
    %end;
 
    %RhoTables4
