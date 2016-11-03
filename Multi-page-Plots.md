@@ -85,7 +85,7 @@ ods graphics /
 %pages();
 ```
 
-This macro loop will yield three separate RT4 outputs: FIG_TAW_Part1_pre.rtf, FIG_TAW_Part2_pre.rtf, and FIG_TAW_Part3_pre.rtf.
+This macro loop will yield three separate RT4 outputs: FIG_TAW_Page1_pre.rtf, FIG_TAW_Page2_pre.rtf, and FIG_TAW_Page3_pre.rtf.
 
 ![multipage pages individually](https://github.com/RhoInc/sas-sgplot/blob/master/img/multipage/pages_individual.png)
 
