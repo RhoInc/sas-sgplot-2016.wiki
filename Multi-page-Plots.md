@@ -59,7 +59,7 @@ ods graphics /
    noborder
    ;
 
-%macro page();
+%macro pages();
 
    %do i = 1 %to &origin_n;
 
@@ -67,7 +67,7 @@ ods graphics /
 
       ods results off;
       ods listing close;
-      ods rtf file="&pgmdir\&tbl._Part&i._pre.rtf";
+      ods rtf file="&pgmdir\&tbl._Page&i._pre.rtf";
 
       proc sgplot data=cars;
          scatter y=enginesize x=horsepower;
@@ -78,32 +78,16 @@ ods graphics /
       ods listing;
       ods results on;
 
-      *---------- use RT4 ItemPart feature ----------;
-
-      data dummy;
-         x = " ";
-      run;
-
-      %let Def1 = COL|1|C|%rt4pic(&pgmdir\&tbl._Part&i._pre.rtf)|wid(135);
-
-      %RhoTables4
-         (Data=dummy
-         ,Out=&pgmdir/&tbl._Part&i..rtf
-         ,Style=Table
-         ,ItemName=&tbl
-         ,ItemPart=&i
-         );
-
    %end;
 
-%mend page;
+%mend pages;
 
-%page();
+%pages();
 ```
 
-This macro loop will yield three separate RT4 outputs: FIG_TAC_Part1.rtf, FIG_TAC_Part2.rtf, and FIG_TAC_Part3.rtf.
+This macro loop will yield three separate RT4 outputs: FIG_TAC_Part1_pre.rtf, FIG_TAC_Part2_pre.rtf, and FIG_TAC_Part3_pre.rtf.
 
-![multipage parts individual ](https://github.com/RhoInc/sas-sgplot/blob/master/img/multipage/parts_individual.png)
+![multipage pages individually](https://github.com/RhoInc/sas-sgplot/blob/master/img/multipage/parts_individual.png)
 
 <a name="Combine-Pages"/>
 ## Combine Pages
@@ -111,11 +95,28 @@ This macro loop will yield three separate RT4 outputs: FIG_TAC_Part1.rtf, FIG_TA
 Our last step is to combine these parts into one item. This is a one-liner in RT4.
 
 ```
-%rt4CombineParts(Out=&pgmdir/&tbl..rtf);
+%macro wrapatcol();
+
+   data dummy;
+      x = " ";
+   run;
+
+   %do i = 1 %to &origin_n;
+      %let Def1 = COL|1|C|%rt4pic(&pgmdir\&tbl._Part&i._pre.rtf)|wid(135);
+   %end;
+
+   %RhoTables4
+      (Data=dummy
+      ,Out=&pgmdir/&tbl..rtf
+      ,Style=Table
+      ,WrapAtCol=%do i = 2 %to &origin_n; &i %end;
+      );
+
+%mend wrapatcol;
+
+%wrapatcol();
 ```
 
-![multipage parts individual ](https://github.com/RhoInc/sas-sgplot/blob/master/img/multipage/parts_combined.png)
-
-Gotcha: It should be mentioned that the %rt4CombineParts macro call must occur in the same program in which the parts were created. Do not attempt to split up the creation of the parts and the combining of the parts into separate programs. 
+![multipage plot](https://github.com/RhoInc/sas-sgplot/blob/master/img/multipage/parts_combined.png)
 
 Documentation: Assuming you are connected to the Rho network, the RhoTables4 documentation can be found [here](http://sharepoint.vpn.rhoworld.com/kb/Pages/RhoTables4_User_Guide.docx). 
