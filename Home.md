@@ -36,7 +36,7 @@ proc sgplot data=sashelp.cars;
 run;
 ```
 
-![sgplot scatter](https://github.com/RhoInc/sas-sgplot/blob/master/img/sgplot_scatter.png)
+![sgplot scatter](../img/sgplot_scatter.png)
 
 <a name="Marker-Customization"/>
 ## Marker Customization
