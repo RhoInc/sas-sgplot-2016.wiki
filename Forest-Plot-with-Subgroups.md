@@ -15,6 +15,7 @@ The Forest Plot with Subgroups will be developed in several steps.
 * The inspiration for this page comes from the SAS blog [Graphically Speaking](http://blogs.sas.com/content/graphicallyspeaking/2016/05/30/ctspedia-clinical-graphs-subgrouped-forest-plot/).
 
 <a name="The-Goal"/>
+
 ## The Goal
 
 On this page, we walk through the process of creating a forest plot with subgroups, complete with bold group headers, indentations, and alternate group banding. The end goal looks like this:
@@ -22,6 +23,7 @@ On this page, we walk through the process of creating a forest plot with subgrou
 ![subgroup forest the goal](https://github.com/RhoInc/sas-sgplot/blob/master/img/subgroup_forest/the_goal.png)
 
 <a name="Pre-summarized-Dummy-Data"/>
+
 ## Pre-summarized Dummy Data
 
 Because I cannot possibly predict the exact set of statistics or derivation methods that you are going to want to use in your forest plot, this example begins with pre-summarized dummy data. 
@@ -29,6 +31,7 @@ Because I cannot possibly predict the exact set of statistics or derivation meth
 ![subgroup forest pre summarized data](https://github.com/RhoInc/sas-sgplot/blob/master/img/subgroup_forest/pre_summarized_data.png)
 
 <a name="Forest-Only"/>
+
 ## Forest Only
 
 We begin by producing a forest plot with nothing but hazard ratio estimates and CIs.
@@ -58,6 +61,7 @@ run;
 ![subgroup forest ](https://github.com/RhoInc/sas-sgplot/blob/master/img/subgroup_forest/forest_only.png)
 
 <a name="Add-Row-Labels"/>
+
 ## Add Row Labels
 
 Next we add the row labels for each estimate.
@@ -90,6 +94,7 @@ run;
 ![subgroup forest ](https://github.com/RhoInc/sas-sgplot/blob/master/img/subgroup_forest/add_row_labels.png)
 
 <a name="Format-Row-Labels"/>
+
 ## Format Row Labels
 
 Next, we make the row labels look a bit nicer.
@@ -136,6 +141,7 @@ run;
 ![subgroup forest ](https://github.com/RhoInc/sas-sgplot/blob/master/img/subgroup_forest/format_row_labels.png)
 
 <a name="Add-Banding"/>
+
 ## Add Banding
 
 In this step we add banding to every other group. 
@@ -176,6 +182,7 @@ run;
 ![subgroup forest ](https://github.com/RhoInc/sas-sgplot/blob/master/img/subgroup_forest/add_banding.png)
 
 <a name="Add-Statistics"/>
+
 ## Add Statistics
 
 In this step we add lots of statistics to the output.
@@ -223,6 +230,7 @@ run;
 ![subgroup forest ](https://github.com/RhoInc/sas-sgplot/blob/master/img/subgroup_forest/add_statistics.png)
 
 <a name="Axis-Modifications"/>
+
 ## Axis Modifications
 
 Now we go to work on the axis. 
@@ -312,6 +320,7 @@ run;
 ![subgroup forest ](https://github.com/RhoInc/sas-sgplot/blob/master/img/subgroup_forest/axis_modifications.png)
 
 <a name="Style-Modifications"/>
+
 ## Style Modifications
 
 Finally, we change the font to Courier New.
