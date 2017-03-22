@@ -9,7 +9,8 @@ While ODS Graphics facilitate a ton of different ways to capture output, at Rho 
 
 <a name="Setup"/>
 
-## Setup
+Setup
+-----
 
 We begin by defining some macro variables and creating a dataset, just to keep things simple below. 
 
