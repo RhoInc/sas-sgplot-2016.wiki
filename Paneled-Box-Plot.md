@@ -12,6 +12,7 @@
 The Paneled Box Plot will be developed in several steps. A succinct version of the code is available [here](https://github.com/RhoInc/sas-sgplot/blob/master/src/paneled_box_plot.sas).
 
 <a name="The-Goal"/>
+
 ## The Goal
 
 On this page, we will walk through the process of creating a paneled box plot, paneled by visit, with treatment comparisons within each visit. 
@@ -19,6 +20,7 @@ On this page, we will walk through the process of creating a paneled box plot, p
 ![paneled box plot the goal](https://github.com/RhoInc/sas-sgplot/blob/master/img/paneled_box_plot/the_goal.png)
 
 <a name="Dummy-Data"/>
+
 ## Dummy Data
 
 The dummy data used to produce this plot was created with the following data step. This data step is only included for the sake of completeness. Do **not** read, study, or obsess over this data step!
@@ -50,6 +52,7 @@ run;
 ![paneled box plot dummy data](https://github.com/RhoInc/sas-sgplot/blob/master/img/paneled_box_plot/dummy_data.png)
 
 <a name="Vbox-Only"/>
+
 ## Vbox Only
 
 In this step, we will learn how to produce a "vbox only" plot.
@@ -109,6 +112,7 @@ run;
 Notice that we used the option `category` instead of `group`. Had we used `group` we would have end up with a legend, which would require the use of colors (or worse, patterns) to differentiate the groups. Instead, we used `category` so that the `trtpn` values will be displayed on the xaxis.
 
 <a name="Add-Panels"/>
+
 ## Add Panels
 
 An astute observer will have noticed that the above code did not produce a paneled plot. In this step, we switch from SGPLOT to SGPANEL. The `vbox` statement remains unaltered. We add the aptly-named `panelby` statement so that SGPANEL will know how to panel the data.
@@ -130,6 +134,7 @@ run;
 Notice how the header labels for the panels are pretty crude. Also notice how the individual panels are drawn so large that only two can fit on a page. 
 
 <a name="Make-Panels-Nice"/>
+
 ## Make Panels Nice
 
 In this step we clean up the header labels and shrink the panels so that all visits fit on one page.
@@ -181,6 +186,7 @@ run;
 The purpose of the `novarname` option is to prevent the header labels from including the variable name (e.g., `avisitn = Week 1`).
 
 <a name="Make-Axes-Nice"/>
+
 ## Make Axes Nice
 
 Next we clean up the axes.
@@ -242,6 +248,7 @@ run;
 ![paneled box plot make axes nice](https://github.com/RhoInc/sas-sgplot/blob/master/img/paneled_box_plot/make_axes_nice.png)
 
 <a name="Style-Modifications"/>
+
 ## Style Modifications
 
 As a penultimate step, we perform some style modifications to change fonts.
@@ -284,6 +291,7 @@ ods rtf close;
 ![paneled box plot style modifications](https://github.com/RhoInc/sas-sgplot/blob/master/img/paneled_box_plot/style_modifications.png)
 
 <a name="Fix-Colaxis"/>
+
 ## Fix Colaxis
 
 Unfortunately, changing the font resulted in the colaxis values being rotated. **Unacceptable!** We will use the `fitpolicy` option to fix this. 
