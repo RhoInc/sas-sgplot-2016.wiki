@@ -7,6 +7,7 @@
 1. <a href="#GTL-Version">GTL Version</a>
 
 <a name="The-Goal"/>
+
 ## The Goal
 
 On this page we learn how to arrange two independent plots side-by-side on one page. 
@@ -16,6 +17,7 @@ On this page we learn how to arrange two independent plots side-by-side on one p
 Note that each individual plot is 4in x 4in and the overall plot is 8in x 4in.
 
 <a name="Setup"/>
+
 ## Setup
 
 We begin by defining some macro variables and creating a dataset, just to keep things simple below. 
@@ -31,6 +33,7 @@ run;
 ```
 
 <a name="RhoTables-Version"/>
+
 ## RhoTables Version
 
 The first step in the RhoTables version is to create two separate RTF files, one with a linear scale y-axis and the other with a log scale y-axis. Each of these individual plots will be created 4in x 4in. 
@@ -109,6 +112,7 @@ Pretty straightforward, eh!?
 RhoTables4 also provides you with the ability to use the `LVL()` option to put multiple graphs on multiple rows. Assuming you are connected to the Rho network, the RhoTables4 documentation can be found [here](http://sharepoint.vpn.rhoworld.com/kb/Pages/RhoTables4_User_Guide.docx). The relevant content is towards the end of section 13.1.2.
 
 <a name="GREPLAY-Version"/>
+
 ## GREPLAY Version
 
 A more generic (i.e., non-RhoTables4-dependent) method for arranging multiple plots on a page is to use GREPLAY. An outline of the GREPLAY process is:
@@ -192,6 +196,7 @@ ods results on;
 This GREPLAY step leaves us with a plain ole RTF file. We will leave the final RhoTables step as an exercise for the reader. 
 
 <a name="GTL-Version"/>
+
 ## GTL Version
 
 One very nice thing about SGPLOT is the TMPLOUT option. This option converts your SGPLOT code into GTL code. 
