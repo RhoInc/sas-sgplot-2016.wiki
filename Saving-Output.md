@@ -8,6 +8,7 @@
 While ODS Graphics facilitate a ton of different ways to capture output, at Rho we generally only have to worry about a few different variations.
 
 <a name="Setup"/>
+
 ## Setup
 
 We begin by defining some macro variables and creating a dataset, just to keep things simple below. 
@@ -23,6 +24,7 @@ run;
 ```
 
 <a name="ODS-Sandwich"/>
+
 ## ODS Sandwich
 
 In theory capturing graphs in an RTF file is straightforward. 
@@ -89,6 +91,7 @@ Much of the above is self-explanatory (e.g., `noborder`). The items that could s
   - We name the resulting file `FIG_TAA_pre.rtf` because it is typically only an intermediate step along the way to creating RhoTables output. Speaking of which...
 
 <a name="RhoTables4"/>
+
 ## RhoTables4
 
 We don't usually want an image-only RTF file. Usually we want to add titles and footnotes via RhoTables. Assuming you have just created an RTF file using the ODS sandwich method described above, using RhoTables to add titles and footnotes is not too difficult.
@@ -117,6 +120,7 @@ Gotcha: In RhoTables3 we would pass a zero-record dataset to the macro. In RhoTa
 Documentation: Assuming you are connected to the Rho network, the RhoTables4 documentation can be found [here](http://sharepoint.vpn.rhoworld.com/kb/Pages/RhoTables4_User_Guide.docx). The relevant content is in section 13.1.
 
 <a name="Scalable-Vector-Graphics"/>
+
 ## Scalable Vector Graphics
 
 Scalable Vector Graphics (SVG) is an image format that allows you to zoom in/out on a graph without losing resolution. They are a great image format for publication graphics. The simplest way to generate an SVG graphic is with the `imagefmt=pdf` option. 
