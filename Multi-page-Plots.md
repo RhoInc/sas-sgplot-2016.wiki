@@ -8,6 +8,7 @@
 Producing multi-page plots with RhoTables is a bit tedious. First we must produce each page as a standalone RT4 output. We then combine the standalone outputs into one large RT4 output.
 
 <a name="Setup"/>
+
 ## Setup
 
 We begin by defining some macro variables and creating a dataset, just to keep things simple below. 
@@ -22,6 +23,7 @@ proc sort data=sashelp.cars out=cars;
 run;
 ```
 <a name="Prep-for-Macro-Looping"/>
+
 ## Prep for Macro Looping
 
 We are going to produce a set of scatter plots of `enginesize` by `horsepower` with one plot/page per `origin` (USA, Europe, Asia). We begin by creating a suite of macro variables corresponding to each value of `origin`. PROC SQL is quite handy for this purpose.
@@ -40,6 +42,7 @@ quit;
 The macro variable `origin_n` tells us how many `origin` values there were. The macro variables `origin1`, `origin2`, and `origin3` contain the actual values.
 
 <a name="Produce-Individual-Pages"/>
+
 ## Produce Individual Pages
 
 Next we use a macro loop to cycle over the origins. Within the macro loop we first create one plain RTF file per page. 
@@ -90,6 +93,7 @@ This macro loop will yield three separate RT4 outputs: FIG_TAW_Page1_pre.rtf, FI
 ![multipage pages individually](https://github.com/RhoInc/sas-sgplot/blob/master/img/multipage/pages_individual.png)
 
 <a name="Combine-Pages"/>
+
 ## Combine Pages
 
 Our last step is to combine these parts into one item. First we create one column definition per page. Then we use use the `WrapAtCol=` option. Note that the macro loop for `WrapAtCol=` starts at **2**.
