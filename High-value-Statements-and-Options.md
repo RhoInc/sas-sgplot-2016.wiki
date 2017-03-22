@@ -9,6 +9,7 @@ There are over 30 different plot statements in SGPLOT, each with as many as 40 d
 **Credit**: the below image were copied with permission from the excellent SGF 2015 paper [Graphing Made Easy with SGPLOT and SGPANEL Procedures](http://support.sas.com/resources/papers/proceedings15/2441-2015.pdf).
 
 <a name="High-value-Plot-Statements"/>
+
 ## High-value Plot Statements
 
 ![scatter](https://github.com/RhoInc/sas-sgplot/blob/master/img/made_easy/scatter.png)
@@ -21,6 +22,7 @@ SERIES X=*variable* Y=*variable* / GROUP=*variable*;
 STEP X=*variable* Y=*variable* / GROUP=*variable*;
 
 <a name="High-value-Plot-Options"/>
+
 ## High-value Plot Options
 
 To modify marker and line attributes for non-grouped data, use these options:
@@ -41,6 +43,7 @@ Then use the `%modstyle` macro to change your marker and line attributes.
 %modstyle(markers=*list of shapes*, linestyles=*list of patterns*, colors=*list of colors", *etc.*);
 
 <a name="High-value-Other-Statements"/>
+
 ## High-value Other Statements
 
 ![axes](https://github.com/RhoInc/sas-sgplot/blob/master/img/made_easy/axes.png)
