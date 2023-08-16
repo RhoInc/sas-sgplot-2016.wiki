@@ -94,16 +94,18 @@ data dummy;
 run;
 
 *---------- put plots in columns 1 and 2 using rt4pic ----------;
-%let Def1 = COL|1|C|%rt4pic(&pgmdir\rt4_&tbl._left.rtf)|wid(67);
-%let Def2 = COL|2|C|%rt4pic(&pgmdir\rt4_&tbl._right.rtf)|wid(67);
+%let Def1 = COL|1|C|%rt4pic(&pgmdir\rt4_&tbl._left.rtf)|wid(62);
+%let Def2 = COL|2|C|%rt4pic(&pgmdir\rt4_&tbl._right.rtf)|wid(62);
 
 *---------- RhoTables call ----------;
 %RhoTables4
-   (Data=dummy
-   ,Out=&pgmdir\rt4_&tbl..rtf
+   (ItemName=&tbl
+   ,ItemType=figure
    ,Style=Table
-   );
-```
+   ,LineSize=126
+   ,PageSize=52
+   ,Data=dummy
+   );```
 
 ![rt4 combined](https://github.com/RhoInc/sas-sgplot/blob/master/img/one_by_two/the_goal.png)
 
