@@ -104,7 +104,7 @@ data dummy;
 run;
 
 *---------- put plot in column 1 using rt4pic ----------;
-%let Def1 = COL|1|C|%rt4pic(&pgmdir\&tbl._pre.rtf)|wid(135);
+%let Def1 = COL|1|C|%rt4pic(&pgmdir\&tbl._pre.rtf)|wid(126);
 
 *---------- RhoTables call ----------;
 %RhoTables4
