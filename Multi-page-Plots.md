@@ -110,9 +110,12 @@ Our last step is to combine these parts into one item. First we create one colum
    %end;
 
    %RhoTables4
-      (Data=dummy
-      ,Out=&pgmdir/&tbl..rtf
+      (ItemName=&tbl
+      ,ItemType=figure
       ,Style=Table
+      ,LineSize=126
+      ,PageSize=52
+      ,Data=dummy
       ,WrapAtCol=%do i = 2 %to &origin_n; &i %end;
       );
 
