@@ -108,9 +108,12 @@ run;
 
 *---------- RhoTables call ----------;
 %RhoTables4
-   (Data=dummy
-   ,Out=&pgmdir\&tbl..rtf
+   (ItemName=&tbl
+   ,ItemType=figure
    ,Style=Table
+   ,LineSize=126
+   ,PageSize=52
+   ,Data=dummy
    );
 ```
 
