@@ -106,7 +106,7 @@ Our last step is to combine these parts into one item. First we create one colum
    run;
 
    %do i = 1 %to &origin_n;
-      %let Def&i = COL|&i|C|%rt4pic(&pgmdir\&tbl._Page&i._pre.rtf)|wid(135);
+      %let Def&i = COL|&i|C|%rt4pic(&pgmdir\&tbl._Page&i._pre.rtf)|wid(126);
    %end;
 
    %RhoTables4
